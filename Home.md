@@ -4,4 +4,4 @@ Here you'll find following pages:
 * How does it work
 * What tools and apps are supported
 * How to install the button
-* Hey, you're missing X app!!! 
+* [Hey, you're missing X app!!!](https://github.com/toggl/toggl-button/wiki/User-requested-buttons) 
