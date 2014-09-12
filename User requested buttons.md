@@ -3,7 +3,6 @@ Here's the list of all integrations requested by our users. If you feel your cod
 * Teamwork (https://www.teamwork.com/) #114 
 * Planbox #107 
 * Assembla #95 
-* Wunderlist #89 
 * Google Calendar #88 
 * Draft (http://www.draftin.com/) #86 
 * Gingko (http://www.gingkoapp.com/) #86 
