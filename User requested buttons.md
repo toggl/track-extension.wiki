@@ -8,3 +8,4 @@ Here's the list of all integrations requested by our users. If you feel your cod
 * Gingko (http://www.gingkoapp.com/) #86 
 * IQTELL (http://www.iqtell.com/) #86 
 * Gmail (http://www.gmail.com/) #131
+* Sprintly (http://sprint.ly/) #133
