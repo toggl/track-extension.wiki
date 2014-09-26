@@ -10,7 +10,7 @@ Adding this domain to Toggl Button extension can be done as follows.
 
 ### Add your domain and connected service information to manifest.json file
 
-Add tab permission:
+Add url permission:
 
     "permissions": [
       "tabs",
