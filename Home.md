@@ -1,7 +1,7 @@
 Welcome to the toggl-button wiki!
 
 Here you'll find following pages: 
-* How does it work?
+* [How does it work?](https://github.com/toggl/toggl-button/wiki/How-does-it-work%3F)
 * [What tools and apps are supported?](https://github.com/toggl/toggl-button/wiki/What-tools-and-apps-are-supported)
 * Where can I find the Button?
 * [How to install the button?](https://github.com/toggl/toggl-button/wiki/How-to-install-Toggl-Button)
