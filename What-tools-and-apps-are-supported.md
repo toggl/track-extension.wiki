@@ -1,7 +1,30 @@
-[TeamWeek][2], [Pivotal Tracker][3], [Github][4], [Asana][5], [Unfuddle][6], [Gitlab][7],
-[Trello][8], [Worksection][9], [Redbooth][10], [Podio][11], [Basecamp][12], [JIRA][13], [Producteev][14],
-[Bitbucket][15], [Stifer][16], [Google Docs][17], [Redmine][18], [YouTrack][19], [CapsuleCRM][20],
-[Xero][21], [Zendesk][22], [Any.do][23], [Todoist][24], [Trac][25], [Wunderlist][26] 
+Toggl Button compatible services are:
+
+* [TeamWeek][2]
+* [Pivotal Tracker][3]
+* [Github][4]
+* [Asana][5]
+* [Unfuddle][6]
+* [Gitlab][7]
+* [Trello][8]
+* [Worksection][9]
+* [Redbooth][10]
+* [Podio][11]
+* [Basecamp][12]
+* [JIRA][13]
+* [Producteev][14]
+* [Bitbucket][15]
+* [Stifer][16]
+* [Google Docs][17]
+* [Redmine][18]
+* [YouTrack][19]
+* [CapsuleCRM][20]
+* [Xero][21]
+* [Zendesk][22]
+* [Any.do][23]
+* [Todoist][24]
+* [Trac][25]
+* [Wunderlist][26] 
 
 [1]: https://www.toggl.com/
 [2]: https://teamweek.com/
