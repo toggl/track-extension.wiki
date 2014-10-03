@@ -8,6 +8,6 @@
 ## Installing from Chrome Web Store
 
 1. Go to [Toggl Button page](https://chrome.google.com/webstore/detail/toggl-button/oejgccbfbmkkpaidnkphaiaecficdnfn) in the Chrome Web Store.
-2. Click “Add to Chrome” in the Chrome Web Store.
+2. Click “Add to Chrome”
 3. Log in to Toggl.com (you can close Toggl once you’ve logged in)
 4. “Start timer” inside your other web tool and the task’s name will be added to your Toggl time entry description.
