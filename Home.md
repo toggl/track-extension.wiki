@@ -3,6 +3,6 @@ Welcome to the toggl-button wiki!
 Here you'll find following pages: 
 * How does it work
 * What tools and apps are supported
-* How to install the button
+* [How to install the button](https://github.com/toggl/toggl-button/wiki/How-to-install-Toggl-Button)
 * [Adding custom domains](https://github.com/toggl/toggl-button/wiki/Adding-custom-domains) 
 * [Hey, you're missing X app!!!](https://github.com/toggl/toggl-button/wiki/User-requested-buttons) 
