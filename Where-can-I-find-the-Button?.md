@@ -18,6 +18,8 @@
 ![Redbooth](http://support.toggl.com/wp-content/uploads/sites/7/2014/10/redbooth.png)
 ### Teamweek
 ![Teamweek](http://support.toggl.com/wp-content/uploads/sites/7/2014/10/teamweek.png)
+### Todoist
+![Todoist](http://support.toggl.com/wp-content/uploads/sites/7/2014/10/todoist.png)
 ### Trac
 ![Trac](http://support.toggl.com/wp-content/uploads/sites/7/2014/10/trac.png)
 ### Trello
