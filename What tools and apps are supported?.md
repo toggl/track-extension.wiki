@@ -24,7 +24,8 @@ Toggl Button compatible services are:
 * [Any.do][23]
 * [Todoist][24]
 * [Trac][25]
-* [Wunderlist][26] 
+* [Wunderlist][26]
+* [Toodledo][27]
 
 [1]: https://www.toggl.com/
 [2]: https://teamweek.com/
@@ -52,3 +53,4 @@ Toggl Button compatible services are:
 [24]: https://todoist.com/
 [25]: http://trac.edgewall.org/
 [26]: https://www.wunderlist.com
+[27]: https://www.toodledo.com/
