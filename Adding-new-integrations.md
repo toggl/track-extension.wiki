@@ -2,13 +2,12 @@ This is a by example type of tutorial about how to add integration of a new tool
 
 As an example I'm going to go through the process of adding an integration named SuperCoolTool (with url https://www.supercooltool.com) to Toggl Button extension.
 
-Adding new integration tool to Toggl Button extension can be done as follows.
 
 ### Clone the Toggl Button repo  
     
     git clone git@github.com:toggl/toggl-button.git
 
-### Add your new tool to manifest.json file permissions
+### Add your new tool information to manifest.json
 
 Add url permission:
 
@@ -37,14 +36,14 @@ Add service specific content script matching:
       "js": ["scripts/content/supercooltool.js"]
     },
 
-### Create contents script for adding button to the service's page
+### Create contents script for adding button to the service's web page
 
 Create the file that you referenced in the manifest file. In our case it is named `supercooltool.js`
 We create it into the path:
 
  `src/scripts/content/supercooltool.js`
 
-This is the script that determines where an how the toggl button is displayed on the page.
+This is the script that determines where the Toggl button is displayed on the page and how it functions.
 
 The script should look something like this:
 
@@ -68,10 +67,16 @@ The script should look something like this:
 
 Let's go through it step by step:
 
-Header
+##### Header
   /*jslint indent: 2 */
   /*global $: false, document: false, togglbutton: false*/
   'use strict';
+
+##### Render
+
+`#task:not(.toggl)` - is the container that must be visible when adding toggl button link. From this part of the page all the relevant information is fetched.
+`$('.title', elem).textContent` - We get the description of the time entry from element with a classname ".title" that is inside the before set elem variable (in our case it is #task:not(.toggl))
+`$('.project', elem).textContent` - We get the project name of the time entry from element with a classname ".project" that is inside the before set elem variable (in our case it is #task:not(.toggl))
 
   togglbutton.render('#task:not(.toggl)', {observe: true}, function (elem) {
     var link,
@@ -79,6 +84,7 @@ Header
       project = $('.project', elem).textContent;
 
 ##### Link
+
 className - this should be same as the tools name
 description - this is the description value that was set in the previous point
 project - this is the project value that was set in the previous point
@@ -88,12 +94,15 @@ project - this is the project value that was set in the previous point
       description: description,
       projectName: project
     });
+
+
 ##### Toggl button location
-The '.link-list' class is a to the end of which the toggl button will be inserted.
+
+The '.link-list' class is a container to which we append the Toggl Button link.
     $('.link-list').appendChild(link);
   });
 
-(optional)
+_(optional)_
 After completing the script it is advised you run make lint int the root directory of the program. This shows all the linting errors that appear in the script. 
 
 ### Update README.md with your tool information
