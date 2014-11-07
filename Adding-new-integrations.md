@@ -69,6 +69,9 @@ The script should look something like this:
 #### Let's go through it step by step:
 
 ##### Header
+
+This is needed for out javascript linting check. This can be just copied without modifications.
+
     /*jslint indent: 2 */
     /*global $: false, document: false, togglbutton: false*/
     'use strict';
@@ -79,7 +82,7 @@ The script should look something like this:
 
 `$('.title', elem).textContent` - We get the description of the time entry from element with a selector `_.title_` that is inside the before set elem variable (in our case it is `_#task:not(.toggl)_`)
 
-`$('.project', elem).textContent` - We get the project name of the time entry from element with a selector `_.project_` that is inside the before set elem variable (in our case it is `_#task:not(.toggl)_`)
+`$('.project', elem).textContent` - We get the project name of the time entry from element with a selector `_.project_` that is inside the before set elem variable (in our case elem is elemtn with selector `_#task:not(.toggl)_`)
 
     togglbutton.render('#task:not(.toggl)', {observe: true}, function (elem) {
       var link,
@@ -88,9 +91,9 @@ The script should look something like this:
 
 ##### Link
 
-className - this should be same as the tools name
-description - this is the description value that was set in the previous point
-project - this is the project value that was set in the previous point
+className - this should be same as the name of the tool
+description - this is the description value that was set in the previous section
+project - this is the project value that was set in the previous section
 
     link = togglbutton.createTimerLink({
       className: 'supercooltool',
@@ -101,13 +104,14 @@ project - this is the project value that was set in the previous point
 
 ##### Toggl button location
 
-The '.link-list' class is a container to which we append the Toggl Button link.
+The `_.link-list_` class is a container to which we append the Toggl Button link.
    
     $('.link-list').appendChild(link);
 
 
 _(optional)_
-After completing the script it is advised you run make lint int the root directory of the program. This shows all the linting errors that appear in the script. 
+After completing the script it is advised you run `make lint` command in the root directory of the Toggl Button project. This shows all the linting errors that appear in the script. If any errors are shown it is advised you fix them accordingly.
+
 
 ### Update README.md with your tool information
 
@@ -125,7 +129,7 @@ Now there are two more places where all the tools are listed add your tool name 
 
 ` - [SuperCoolTool][27]`
 
-If you have done all that you are ready to submit a pull request. Toggl Button developers will review what you have done and if all is good it will be merged shortly. 
+If you have done all that you are ready to submit a [pull request](https://github.com/toggl/toggl-button/pulls). Toggl Button developers will review what you have done and if all is good it will be merged shortly. 
 
 ### Some user created service integration examples
 
