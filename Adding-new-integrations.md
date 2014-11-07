@@ -38,8 +38,11 @@ Add service specific content script matching:
     },
 
 ### Create contents script for adding button to the service's page
+
 Create the file that you referenced in the manifest file. In our case it is named `supercooltool.js`
-We create it into the path `src/scripts/content/supercooltool.js`
+We create it into the path:
+
+ `src/scripts/content/supercooltool.js`
 
 This is the script that determines where an how the toggl button is displayed on the page.
 
@@ -47,9 +50,12 @@ This is the script that determines where an how the toggl button is displayed on
 
 There's three places you have to add your tool here. Right at the bottom there is list of url-s.
 Add you tool url after the last tool. 
-If the last tool is: 
+If the last tool is:
+
 `  [27]: https://www.toodledo.com/`
+
 add your tool to the next line
+
 `  [28]: https://www.supercooltool.com/`
 
 Now there are two more places where all the tools are listed add your tool name there like this:
