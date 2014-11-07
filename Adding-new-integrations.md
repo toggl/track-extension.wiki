@@ -46,6 +46,56 @@ We create it into the path:
 
 This is the script that determines where an how the toggl button is displayed on the page.
 
+The script should look something like this:
+
+  /*jslint indent: 2 */
+  /*global $: false, document: false, togglbutton: false*/
+  'use strict';
+
+  togglbutton.render('#task:not(.toggl)', {observe: true}, function (elem) {
+    var link,
+      description = $('.title', elem).textContent,
+      project = $('.project', elem).textContent;
+
+    link = togglbutton.createTimerLink({
+      className: 'supercooltool',
+      description: description,
+      projectName: project
+    });
+
+    $('.link-list').appendChild(link);
+  });
+
+Let's go through it step by step:
+
+Header
+  /*jslint indent: 2 */
+  /*global $: false, document: false, togglbutton: false*/
+  'use strict';
+
+  togglbutton.render('#task:not(.toggl)', {observe: true}, function (elem) {
+    var link,
+      description = $('.title', elem).textContent,
+      project = $('.project', elem).textContent;
+
+##### Link
+className - this should be same as the tools name
+description - this is the description value that was set in the previous point
+project - this is the project value that was set in the previous point
+
+    link = togglbutton.createTimerLink({
+      className: 'supercooltool',
+      description: description,
+      projectName: project
+    });
+##### Toggl button location
+The '.link-list' class is a to the end of which the toggl button will be inserted.
+    $('.link-list').appendChild(link);
+  });
+
+(optional)
+After completing the script it is advised you run make lint int the root directory of the program. This shows all the linting errors that appear in the script. 
+
 ### Update README.md with your tool information
 
 There's three places you have to add your tool here. Right at the bottom there is list of url-s.
@@ -59,6 +109,7 @@ add your tool to the next line
 `  [28]: https://www.supercooltool.com/`
 
 Now there are two more places where all the tools are listed add your tool name there like this:
+
 ` - [SuperCoolTool][27]`
 
 If you have done all that you are ready to submit a pull request. Toggl Button developers will review what you have done and if all is good it will be merged shortly. 
