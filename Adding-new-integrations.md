@@ -58,6 +58,7 @@ Now there are two more places where all the tools are listed add your tool name 
 If you have done all that you are ready to submit a pull request. Toggl Button developers will review what you have done and if all is good it will be merged shortly. 
 
 ### Some user created service integration examples
-[Toodledo](https://github.com/toggl/toggl-button/pull/148)
-[Zendesk](https://github.com/toggl/toggl-button/pull/79)
-[YouTrack](https://github.com/toggl/toggl-button/pull/60)
+
+* [Toodledo](https://github.com/toggl/toggl-button/pull/148)
+* [Zendesk](https://github.com/toggl/toggl-button/pull/79)
+* [YouTrack](https://github.com/toggl/toggl-button/pull/60)
