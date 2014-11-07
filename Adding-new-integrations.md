@@ -129,7 +129,7 @@ Now there are two more places where all the tools are listed add your tool name 
 
 ` - [SuperCoolTool][27]`
 
-If you have done all that you are ready to submit a [pull request](https://github.com/toggl/toggl-button/pulls). Toggl Button developers will review what you have done and if all is good it will be merged shortly. 
+If you have done all that you are ready to submit a [pull request](https://github.com/toggl/toggl-button/pulls). Toggl Button developers will review what you have done and if all is good, it will be merged shortly. 
 
 ### Some user created service integration examples
 
