@@ -41,6 +41,8 @@ Add service specific content script matching:
 Create the file that you referenced in the manifest file. In our case it is named "supercooltool.js"
 We create it into the path "src/scripts/content/supercooltool.js"
 
+This is the script that determines where an how the toggl button is displayed on the page.
+
 ### Update README.md with your tool information
 
 There's three places you have to add your tool here. Right at the bottom there is list of url-s.
@@ -50,7 +52,12 @@ If the last tool is:
 add your tool to the next line
   [28]: https://www.supercooltool.com/
 
+Now there are two more places where all the tools are listed add your tool name there like this:
+ - [SuperCoolTool][27]
 
-### Take a look at some examples
+If you have done all that you are ready to submit a pull request. Toggl Button developers will review what you have done and if all is good it will be merged shortly. 
 
-https://github.com/nkmry/toggl-button/commit/bad0b0a1336d30da5efde929820719731ab7f97a
+### Some user created service integration examples
+[Toodledo](https://github.com/toggl/toggl-button/pull/148)
+[Zendesk](https://github.com/toggl/toggl-button/pull/79)
+[YouTrack](https://github.com/toggl/toggl-button/pull/60)
