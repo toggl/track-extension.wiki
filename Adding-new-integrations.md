@@ -78,11 +78,11 @@ This is needed for out javascript linting check. This can be just copied without
 
 ##### Render
 
-`#task:not(.toggl)` - This is the selector of the container that must be visible when adding toggl button link. Note the `:not(.toggl)`, this prevents extension adding toggl button multiple times to the page. If Toggl Button is shown inside of a popup view this should be the selector of this popupview. From this part of the page all the relevant information is fetched.
+`#task:not(.toggl)` - This is the selector of the container that must be visible when adding toggl button link. Note the `:not(.toggl)`, this prevents extension adding toggl button multiple times to the page. If Toggl Button is shown inside of a popup view this should be the selector of this popup view. From this part of the page all the relevant information is fetched.
 
 `$('.title', elem).textContent` - We get the description of the time entry from element with a selector `_.title_` that is inside the before set elem variable (in our case it is `_#task:not(.toggl)_`)
 
-`$('.project', elem).textContent` - We get the project name of the time entry from element with a selector `_.project_` that is inside the before set elem variable (in our case elem is elemtn with selector `_#task:not(.toggl)_`)
+`$('.project', elem).textContent` - We get the project name of the time entry from element with a selector `_.project_` that is inside the before set elem variable (in our case elem is element with selector `_#task:not(.toggl)_`)
 
     togglbutton.render('#task:not(.toggl)', {observe: true}, function (elem) {
       var link,
