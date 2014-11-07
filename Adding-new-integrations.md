@@ -39,6 +39,7 @@ Add service specific content script matching:
 ### Create contents script for adding button to the service's web page
 
 Create the file that you referenced in the manifest file. In our case it is named `supercooltool.js`
+
 We create it into the path:
 
  `src/scripts/content/supercooltool.js`
@@ -65,7 +66,7 @@ The script should look something like this:
       $('.link-list').appendChild(link);
     });
 
-Let's go through it step by step:
+#### Let's go through it step by step:
 
 ##### Header
     /*jslint indent: 2 */
@@ -74,11 +75,11 @@ Let's go through it step by step:
 
 ##### Render
 
-`#task:not(.toggl)` - is the container that must be visible when adding toggl button link. From this part of the page all the relevant information is fetched.
+`#task:not(.toggl)` - This is the selector of the container that must be visible when adding toggl button link. Note the `:not(.toggl)`, this prevents extension adding toggl button multiple times to the page. If Toggl Button is shown inside of a popup view this should be the selector of this popupview. From this part of the page all the relevant information is fetched.
 
-`$('.title', elem).textContent` - We get the description of the time entry from element with a classname `.title` that is inside the before set elem variable (in our case it is `#task:not(.toggl)`)
+`$('.title', elem).textContent` - We get the description of the time entry from element with a selector `_.title_` that is inside the before set elem variable (in our case it is `_#task:not(.toggl)_`)
 
-`$('.project', elem).textContent` - We get the project name of the time entry from element with a classname ".project" that is inside the before set elem variable (in our case it is `#task:not(.toggl)`)
+`$('.project', elem).textContent` - We get the project name of the time entry from element with a selector `_.project_` that is inside the before set elem variable (in our case it is `_#task:not(.toggl)_`)
 
     togglbutton.render('#task:not(.toggl)', {observe: true}, function (elem) {
       var link,
@@ -102,8 +103,8 @@ project - this is the project value that was set in the previous point
 
 The '.link-list' class is a container to which we append the Toggl Button link.
    
-      $('.link-list').appendChild(link);
-    });
+    $('.link-list').appendChild(link);
+
 
 _(optional)_
 After completing the script it is advised you run make lint int the root directory of the program. This shows all the linting errors that appear in the script. 
