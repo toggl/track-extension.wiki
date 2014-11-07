@@ -47,41 +47,43 @@ This is the script that determines where the Toggl button is displayed on the pa
 
 The script should look something like this:
 
-  /*jslint indent: 2 */
-  /*global $: false, document: false, togglbutton: false*/
-  'use strict';
+    /*jslint indent: 2 */
+    /*global $: false, document: false, togglbutton: false*/
+    'use strict';
 
-  togglbutton.render('#task:not(.toggl)', {observe: true}, function (elem) {
-    var link,
-      description = $('.title', elem).textContent,
-      project = $('.project', elem).textContent;
+    togglbutton.render('#task:not(.toggl)', {observe: true}, function (elem) {
+      var link,
+        description = $('.title', elem).textContent,
+        project = $('.project', elem).textContent;
 
-    link = togglbutton.createTimerLink({
-      className: 'supercooltool',
-      description: description,
-      projectName: project
+      link = togglbutton.createTimerLink({
+        className: 'supercooltool',
+        description: description,
+        projectName: project
+      });
+
+      $('.link-list').appendChild(link);
     });
-
-    $('.link-list').appendChild(link);
-  });
 
 Let's go through it step by step:
 
 ##### Header
-  /*jslint indent: 2 */
-  /*global $: false, document: false, togglbutton: false*/
-  'use strict';
+    /*jslint indent: 2 */
+    /*global $: false, document: false, togglbutton: false*/
+    'use strict';
 
 ##### Render
 
 `#task:not(.toggl)` - is the container that must be visible when adding toggl button link. From this part of the page all the relevant information is fetched.
-`$('.title', elem).textContent` - We get the description of the time entry from element with a classname ".title" that is inside the before set elem variable (in our case it is #task:not(.toggl))
-`$('.project', elem).textContent` - We get the project name of the time entry from element with a classname ".project" that is inside the before set elem variable (in our case it is #task:not(.toggl))
 
-  togglbutton.render('#task:not(.toggl)', {observe: true}, function (elem) {
-    var link,
-      description = $('.title', elem).textContent,
-      project = $('.project', elem).textContent;
+`$('.title', elem).textContent` - We get the description of the time entry from element with a classname `.title` that is inside the before set elem variable (in our case it is `#task:not(.toggl)`)
+
+`$('.project', elem).textContent` - We get the project name of the time entry from element with a classname ".project" that is inside the before set elem variable (in our case it is `#task:not(.toggl)`)
+
+    togglbutton.render('#task:not(.toggl)', {observe: true}, function (elem) {
+      var link,
+        description = $('.title', elem).textContent,
+        project = $('.project', elem).textContent;
 
 ##### Link
 
@@ -99,8 +101,9 @@ project - this is the project value that was set in the previous point
 ##### Toggl button location
 
 The '.link-list' class is a container to which we append the Toggl Button link.
-    $('.link-list').appendChild(link);
-  });
+   
+      $('.link-list').appendChild(link);
+    });
 
 _(optional)_
 After completing the script it is advised you run make lint int the root directory of the program. This shows all the linting errors that appear in the script. 
