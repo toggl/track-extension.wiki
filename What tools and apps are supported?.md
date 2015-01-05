@@ -26,6 +26,8 @@ Toggl Button compatible services are:
 * [Trac][25]
 * [Wunderlist][26]
 * [Toodledo][27]
+* [Teamwork.com][28]
+* [Google Mail][29]
 
 [1]: https://www.toggl.com/
 [2]: https://teamweek.com/
@@ -54,3 +56,5 @@ Toggl Button compatible services are:
 [25]: http://trac.edgewall.org/
 [26]: https://www.wunderlist.com
 [27]: https://www.toodledo.com/
+[28]: https://www.teamwork.com/
+[29]: https://mail.google.com
