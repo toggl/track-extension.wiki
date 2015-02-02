@@ -28,6 +28,8 @@ Toggl Button compatible services are:
 * [Toodledo][27]
 * [Teamwork.com][28]
 * [Google Mail][29]
+* [Taiga][30]
+* [HabitRPG][31]
 
 [1]: https://www.toggl.com/
 [2]: https://teamweek.com/
@@ -58,3 +60,5 @@ Toggl Button compatible services are:
 [27]: https://www.toodledo.com/
 [28]: https://www.teamwork.com/
 [29]: https://mail.google.com
+[30]: https://taiga.io/
+[31]: https://habitrpg.com
