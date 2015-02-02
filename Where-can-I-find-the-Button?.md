@@ -28,3 +28,10 @@
 ![Wunderlist](http://support.toggl.com/wp-content/uploads/sites/7/2014/10/wunderlist.png)
 ### Zendesk
 ![Zendesk](http://support.toggl.com/wp-content/uploads/sites/7/2014/10/zendesk.png)
+### Taiga
+## Task detail view
+![taiga_detail](https://cloud.githubusercontent.com/assets/842229/6000617/92cfa290-aae8-11e4-8e5f-9acfd6935c5b.png)
+### Backlog view
+![taiga_backlog](https://cloud.githubusercontent.com/assets/842229/6000620/97260d5c-aae8-11e4-80bf-011a9a9080a3.png)
+### HabitRPG
+![habitrpg](https://cloud.githubusercontent.com/assets/842229/6000618/92d2f1e8-aae8-11e4-865f-03d8e3ba4fc0.png)
