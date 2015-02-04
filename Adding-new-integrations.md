@@ -80,7 +80,7 @@ This is needed for out javascript linting check. This can be just copied without
 
 `#task:not(.toggl)` - This is the selector of the container that must be visible when adding toggl button link. Note the `:not(.toggl)`, this prevents extension adding toggl button multiple times to the page. If Toggl Button is shown inside of a popup view this should be the selector of this popup view. From this part of the page all the relevant information is fetched.
 
-`{observe: true}` - Observe true means that the extension observes the page for dynamic data loading. This means that if the tool loads some parts of the page with ajax or generates dynamically the Toggl Button extension waits until all loading is done and then adds Toggl Button link to the page.
+`{observe: true}` - This can be one of two values **{}** or **{observe: true}**. Observe true means that the extension observes the page for dynamic data loading. This means that if the tool loads some parts of the page with ajax or generates dynamically the Toggl Button extension waits until all loading is done and then adds Toggl Button link to the page.
 
 `$('.title', elem).textContent` - We get the description of the time entry from element with a selector `.title` that is inside the before set elem variable (in our case it is `#task:not(.toggl)`)
 
