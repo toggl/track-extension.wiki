@@ -82,9 +82,9 @@ This is needed for out javascript linting check. This can be just copied without
 
 `{observe: true}` - Observe true means that the extension observes the page for dynamic data loading. This means that if the tool loads some parts of the page with ajax or generates dynamically the Toggl Button extension waits until all loading is done and then adds Toggl Button link to the page.
 
-`$('.title', elem).textContent` - We get the description of the time entry from element with a selector `__.title__` that is inside the before set elem variable (in our case it is `__#task:not(.toggl)__`)
+`$('.title', elem).textContent` - We get the description of the time entry from element with a selector `.title` that is inside the before set elem variable (in our case it is `#task:not(.toggl)`)
 
-`$('.project', elem).textContent` - We get the project name of the time entry from element with a selector `__.project__` that is inside the before set elem variable (in our case elem is element with selector `_#task:not(.toggl)_` )
+`$('.project', elem).textContent` - We get the project name of the time entry from element with a selector `.project` that is inside the before set elem variable (in our case elem is element with selector `#task:not(.toggl)` )
 
     togglbutton.render('#task:not(.toggl)', {observe: true}, function (elem) {
       var link,
@@ -106,12 +106,13 @@ project - this is the project value that was set in the previous section
 
 ##### Toggl button location
 
-The `__.link-list__` class is a container to which we append the Toggl Button link.
+The `.link-list` class is a container to which we append the Toggl Button link.
    
     $('.link-list').appendChild(link);
 
 
-__(optional)__
+**(optional)**
+
 After completing the script it is advised you run `make lint` command in the root directory of the Toggl Button project. This shows all the linting errors that appear in the script. If any errors are shown it is advised you fix them accordingly.
 
 
