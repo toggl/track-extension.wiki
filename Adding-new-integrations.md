@@ -84,7 +84,7 @@ This is needed for out javascript linting check. This can be just copied without
 
 `$('.title', elem).textContent` - We get the description of the time entry from element with a selector `__.title__` that is inside the before set elem variable (in our case it is `__#task:not(.toggl)__`)
 
-`$('.project', elem).textContent` - We get the project name of the time entry from element with a selector `__.project__` that is inside the before set elem variable (in our case elem is element with selector __#task:not(.toggl)__ )
+`$('.project', elem).textContent` - We get the project name of the time entry from element with a selector `__.project__` that is inside the before set elem variable (in our case elem is element with selector `_#task:not(.toggl)_` )
 
     togglbutton.render('#task:not(.toggl)', {observe: true}, function (elem) {
       var link,
