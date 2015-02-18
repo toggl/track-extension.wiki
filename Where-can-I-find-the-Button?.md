@@ -51,3 +51,5 @@
 ![redmine](https://cloud.githubusercontent.com/assets/842229/6245396/0015ffc2-b767-11e4-8f81-1bfe0f340876.png)
 ### Toodledo
 ![toodledo](https://cloud.githubusercontent.com/assets/842229/6245688/be7631b0-b769-11e4-9041-38c5b9bfef86.png)
+### Help Scout
+![helpscout](https://cloud.githubusercontent.com/assets/842229/6246095/dbb2afe8-b76d-11e4-9d47-221315c883cd.png)
