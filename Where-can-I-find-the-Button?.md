@@ -1,33 +1,34 @@
 ### Any.Do
-![Any.Do](http://support.toggl.com/wp-content/uploads/sites/7/2013/03/anydo.png)
+![anydo](https://cloud.githubusercontent.com/assets/842229/7767148/db34595a-0078-11e5-9e67-74c16ce8704b.png)
 ### Asana
-![Asana](http://support.toggl.com/wp-content/uploads/sites/7/2013/03/asana1.png)
+![asana1](https://cloud.githubusercontent.com/assets/842229/7767161/e6c47a34-0078-11e5-9220-7e24a91a7238.png)
 ### Basecamp
-![Basecamp](http://support.toggl.com/wp-content/uploads/sites/7/2013/03/basecamp.png)
+![basecamp](https://cloud.githubusercontent.com/assets/842229/7767164/ec56a21a-0078-11e5-8a2f-352f5b1f5b61.png)
 ### Bitbucket
-![Bitbucket](http://support.toggl.com/wp-content/uploads/sites/7/2013/03/bitbucket.png)
+![bitbucket](https://cloud.githubusercontent.com/assets/842229/7767165/ec599c36-0078-11e5-8a0c-99d73a9130b3.png)
 ### Google Drive
-![Google Drive](http://support.toggl.com/wp-content/uploads/sites/7/2013/03/gdrive.png)
+![gdrive](https://cloud.githubusercontent.com/assets/842229/7767166/ec720424-0078-11e5-8fa3-d4c894c1d87b.png)
 ### Github
-![Github](http://support.toggl.com/wp-content/uploads/sites/7/2013/03/github.png)
+![github](https://cloud.githubusercontent.com/assets/842229/7767167/ec74347e-0078-11e5-9119-0cabe8813588.png)
 ### Pivotal Tracker
-![Pivotal](http://support.toggl.com/wp-content/uploads/sites/7/2013/03/pivotal1.png)
-### Producteev
-![Producteev](http://support.toggl.com/wp-content/uploads/sites/7/2014/10/producteev.png)
+![pivotal1](https://cloud.githubusercontent.com/assets/842229/7767168/ec7f6e70-0078-11e5-9d9b-c5ab6d7cc6a4.png)
+### Proucteev
+![producteev](https://cloud.githubusercontent.com/assets/842229/7767169/ec81ffdc-0078-11e5-8c0c-f599b797098c.png)
 ### Redbooth
-![Redbooth](http://support.toggl.com/wp-content/uploads/sites/7/2014/10/redbooth.png)
+![redbooth](https://cloud.githubusercontent.com/assets/842229/7767170/ec8308d2-0078-11e5-8307-28e59010c0c7.png)
 ### Teamweek
-![Teamweek](http://support.toggl.com/wp-content/uploads/sites/7/2014/10/teamweek.png)
+![teamweek](https://cloud.githubusercontent.com/assets/842229/7767171/ec86008c-0078-11e5-9d1d-9b484d39ad74.png)
 ### Todoist
-![Todoist](http://support.toggl.com/wp-content/uploads/sites/7/2014/10/todoist.png)
+![todoist](https://cloud.githubusercontent.com/assets/842229/7767173/ec8b1be4-0078-11e5-93ad-3b4977513b79.png)
 ### Trac
-![Trac](http://support.toggl.com/wp-content/uploads/sites/7/2014/10/trac.png)
+![trac](https://cloud.githubusercontent.com/assets/842229/7767174/ec8ce4ec-0078-11e5-92ea-7eafee823c95.png)
 ### Trello
-![Trello](http://support.toggl.com/wp-content/uploads/sites/7/2014/10/trello.png)
+![trello](https://cloud.githubusercontent.com/assets/842229/7767175/ec99c18a-0078-11e5-875b-e2b74716483f.png)
 ### Wunderlist
 ![wunderlist](https://cloud.githubusercontent.com/assets/842229/7767052/08e63e0a-0078-11e5-82b5-d37e64ae40fb.png)
 ### Zendesk
-![Zendesk](http://support.toggl.com/wp-content/uploads/sites/7/2014/10/zendesk.png)
+![zendesk](https://cloud.githubusercontent.com/assets/842229/7767224/5882a7fe-0079-11e5-80b4-7443c469af87.png)
+
 ### Taiga
 #### Task detail view
 ![taiga_detail](https://cloud.githubusercontent.com/assets/842229/6000617/92cfa290-aae8-11e4-8e5f-9acfd6935c5b.png)
