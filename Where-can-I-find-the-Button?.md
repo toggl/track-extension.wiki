@@ -25,7 +25,7 @@
 ### Trello
 ![Trello](http://support.toggl.com/wp-content/uploads/sites/7/2014/10/trello.png)
 ### Wunderlist
-![Wunderlist](http://support.toggl.com/wp-content/uploads/sites/7/2014/10/wunderlist.png)
+![wunderlist](https://cloud.githubusercontent.com/assets/842229/7767052/08e63e0a-0078-11e5-82b5-d37e64ae40fb.png)
 ### Zendesk
 ![Zendesk](http://support.toggl.com/wp-content/uploads/sites/7/2014/10/zendesk.png)
 ### Taiga
@@ -59,3 +59,5 @@
 ![sprintly](https://cloud.githubusercontent.com/assets/842229/6441106/107767d6-c0ed-11e4-81b0-0f3babf12ae3.png)
 ### GetFlow
 ![getflow](https://cloud.githubusercontent.com/assets/842229/6441134/6b7af77e-c0ed-11e4-89b6-63fe3e65e95b.png)
+### TestRail
+![testrail](https://cloud.githubusercontent.com/assets/842229/7767040/e99d5ace-0077-11e5-9fd0-1ad66fe97835.png)
