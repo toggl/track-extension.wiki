@@ -75,7 +75,7 @@
 ####Breeze List view
 <img width="1303" alt="breeze-overview" src="https://cloud.githubusercontent.com/assets/842229/8650996/1def5a5e-297f-11e5-87b6-52a8dc876a14.png">
 
-###Breeze Detail view
+####Breeze Detail view
 <img width="1303" alt="breeze-detail" src="https://cloud.githubusercontent.com/assets/842229/8650993/1ddd5e80-297f-11e5-9b30-41e87350dfb3.png">
 
 ###GQueues
