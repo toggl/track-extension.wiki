@@ -63,3 +63,23 @@
 ![getflow](https://cloud.githubusercontent.com/assets/842229/6441134/6b7af77e-c0ed-11e4-89b6-63fe3e65e95b.png)
 ### TestRail
 ![testrail](https://cloud.githubusercontent.com/assets/842229/7767040/e99d5ace-0077-11e5-9fd0-1ad66fe97835.png)
+
+##Bam bam 
+####Bam bam Detail view
+<img width="1303" alt="bambam-detail" src="https://cloud.githubusercontent.com/assets/842229/8650992/1dd856c4-297f-11e5-8401-da62a9c4f1fa.png">
+####Bam bamList view
+<img width="1303" alt="bambam-overview" src="https://cloud.githubusercontent.com/assets/842229/8650990/1dcfda58-297f-11e5-9f1e-1c15cdd53e73.png">
+###Bugzilla
+<img width="1303" alt="bugzilla" src="https://cloud.githubusercontent.com/assets/842229/8650991/1dd677c8-297f-11e5-8e69-9d0c80b813c2.png">
+###Breeze
+####Breeze List view
+<img width="1303" alt="breeze-overview" src="https://cloud.githubusercontent.com/assets/842229/8650996/1def5a5e-297f-11e5-87b6-52a8dc876a14.png">
+
+###Breeze Detail view
+<img width="1303" alt="breeze-detail" src="https://cloud.githubusercontent.com/assets/842229/8650993/1ddd5e80-297f-11e5-9b30-41e87350dfb3.png">
+
+###GQueues
+<img width="1303" alt="gqueues" src="https://cloud.githubusercontent.com/assets/842229/8650994/1de35f42-297f-11e5-88c5-613041457386.png">
+
+###Wrike
+<img width="1303" alt="wrike" src="https://cloud.githubusercontent.com/assets/842229/8650995/1de3bbae-297f-11e5-8011-03b986fb9eee.png">
