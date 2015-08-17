@@ -84,5 +84,12 @@
 ###Wrike
 <img width="1303" alt="wrike" src="https://cloud.githubusercontent.com/assets/842229/8650995/1de3bbae-297f-11e5-8011-03b986fb9eee.png">
 
-##Codeable
+###Codeable
 <img width="1001" alt="bildschirmfoto 2015-07-21 um 21 30 28" src="https://cloud.githubusercontent.com/assets/865311/8810519/c7c1755a-2fef-11e5-99bc-137282acda0b.png">
+
+###Assembla
+<img width="1180" alt="assembla" src="https://cloud.githubusercontent.com/assets/842229/9305541/d8b651da-44fa-11e5-9a76-e3dfbe7e4a8a.png">
+
+###Waffle.io
+<img width="1369" alt="waffle io" src="https://cloud.githubusercontent.com/assets/842229/9305549/eab2ef06-44fa-11e5-84a8-47e7d5ca6b3d.png">
+
