@@ -6,3 +6,4 @@ Here's the list of all integrations requested by our users. If you feel your cod
 * IQTELL (http://www.iqtell.com/) [#86](https://github.com/toggl/toggl-button/issues/86)
 * Google Keep (https://keep.google.com/)
 * Freshdesk (https://www.freshdesk.com/)
+* Uservoice (https://www.uservoice.com)
