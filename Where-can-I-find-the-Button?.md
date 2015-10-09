@@ -2,7 +2,7 @@
 ### Any.Do
 ![anydo](https://cloud.githubusercontent.com/assets/842229/7767148/db34595a-0078-11e5-9e67-74c16ce8704b.png)
 ### Asana
-![asana1](https://cloud.githubusercontent.com/assets/842229/7767161/e6c47a34-0078-11e5-9220-7e24a91a7238.png)
+<img width="1468" alt="new-asana" src="https://cloud.githubusercontent.com/assets/842229/10393695/c6c8df46-6e9a-11e5-9b14-9b1a2ac90ff6.png">
 ### Basecamp
 ![basecamp](https://cloud.githubusercontent.com/assets/842229/7767164/ec56a21a-0078-11e5-8a2f-352f5b1f5b61.png)
 ### Bitbucket
@@ -82,7 +82,7 @@
 <img width="1303" alt="gqueues" src="https://cloud.githubusercontent.com/assets/842229/8650994/1de35f42-297f-11e5-88c5-613041457386.png">
 
 ###Wrike
-<img width="1303" alt="wrike" src="https://cloud.githubusercontent.com/assets/842229/8650995/1de3bbae-297f-11e5-8011-03b986fb9eee.png">
+<img width="1468" alt="wrike" src="https://cloud.githubusercontent.com/assets/842229/10393694/c6a8e36c-6e9a-11e5-8cd8-64fbca65460a.png">
 
 ###Codeable
 <img width="1001" alt="bildschirmfoto 2015-07-21 um 21 30 28" src="https://cloud.githubusercontent.com/assets/865311/8810519/c7c1755a-2fef-11e5-99bc-137282acda0b.png">
