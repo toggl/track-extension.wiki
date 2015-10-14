@@ -94,5 +94,7 @@
 <img width="1369" alt="waffle io" src="https://cloud.githubusercontent.com/assets/842229/9305549/eab2ef06-44fa-11e5-84a8-47e7d5ca6b3d.png">
 
 ###Salesforce
+####Salesforce Task List view
 ![salesforce_list](https://cloud.githubusercontent.com/assets/842229/10479069/66841cd0-726a-11e5-8544-85809e9c5a27.png)
+####Salesforce Task detail view
 ![salesforce_detail](https://cloud.githubusercontent.com/assets/842229/10479068/6683406c-726a-11e5-8b18-51f2420a98ec.png)
