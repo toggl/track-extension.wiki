@@ -1,0 +1,27 @@
+## On page
+
+* Start timer link
+* Context menu item
+
+## Dropdown menu
+
+* Start timer
+* Stop timer
+* Edit running time entry
+* Open settings
+* Log out
+* Log in
+* ~~Log in with Google~~ (Not implemented)
+
+## Edit Form
+
+* Description
+* Project select
+* Tag select
+* Task select
+* ~~Billable flag~~ (Not implemented)
+
+## Settings
+
+* Websocket (live updates)
+* Tracking reminder
