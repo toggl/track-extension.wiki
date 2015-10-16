@@ -18,7 +18,7 @@
 * Description
 * Project select
 * Tag select
-* Task select
+* Task select (Shown only if selected project has tasks)
 * ~~Billable flag~~ (Not implemented)
 
 ## Settings
