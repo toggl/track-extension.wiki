@@ -98,3 +98,6 @@
 ![salesforce_list](https://cloud.githubusercontent.com/assets/842229/10479069/66841cd0-726a-11e5-8544-85809e9c5a27.png)
 ####Salesforce Task detail view
 ![salesforce_detail](https://cloud.githubusercontent.com/assets/842229/10479068/6683406c-726a-11e5-8b18-51f2420a98ec.png)
+
+### GitLab
+![screen shot 2015-10-16 at 14 23 47](https://cloud.githubusercontent.com/assets/842229/10540551/aabd53d2-7411-11e5-94f9-0ed8d9c7a091.png)
