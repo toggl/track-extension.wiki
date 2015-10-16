@@ -25,3 +25,4 @@
 
 * Websocket (live updates)
 * Tracking reminder
+* Show popup (after starting timer)
