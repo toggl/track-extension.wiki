@@ -27,3 +27,4 @@
 * Tracking reminder
 * Show popup (after starting timer)
 * Pomodoro mode (set time and notification is shown when time has ended)
+* ~~Idle detection (Not released)~~
