@@ -1,7 +1,6 @@
 ## December
 - Pomodoro Updates [#362](https://github.com/toggl/toggl-button/issues/362)
 - Add Basecamp 3 integration [#383](https://github.com/toggl/toggl-button/issues/383)
-
 - Add billable flag display and editing [#348](https://github.com/toggl/toggl-button/issues/348)
 - Add billable and tags icon to dropdown timer [#365](https://github.com/toggl/toggl-button/issues/365)
 
