@@ -88,7 +88,7 @@
 <img width="1001" alt="bildschirmfoto 2015-07-21 um 21 30 28" src="https://cloud.githubusercontent.com/assets/865311/8810519/c7c1755a-2fef-11e5-99bc-137282acda0b.png">
 
 ###Assembla
-<img width="1180" alt="assembla" src="https://cloud.githubusercontent.com/assets/842229/9305541/d8b651da-44fa-11e5-9a76-e3dfbe7e4a8a.png">
+![assembla](https://cloud.githubusercontent.com/assets/842229/12017296/717eee7a-ad5d-11e5-9b07-094f5fdb7bdb.png)
 
 ###Waffle.io
 <img width="1369" alt="waffle io" src="https://cloud.githubusercontent.com/assets/842229/9305549/eab2ef06-44fa-11e5-84a8-47e7d5ca6b3d.png">
