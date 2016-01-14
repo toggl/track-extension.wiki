@@ -111,7 +111,7 @@ The `.link-list` class is a container to which we append the Toggl Button link.
     $('.link-list').appendChild(link);
 
 
-**(optional)**
+##### Linting the code
 
 After completing the script it is advised you run `make lint` command in the root directory of the Toggl Button project. This shows all the linting errors that appear in the script. If any errors are shown it is advised you fix them accordingly.
 
@@ -131,6 +131,8 @@ add your tool to the next line
 Now there are two more places where all the tools are listed add your tool name there like this:
 
 ` - [SuperCoolTool][27]`
+
+_Please use `git squash` and merge all your commits into one commit. This keeps the git log more compact and clear._
 
 If you have done all that you are ready to submit a [pull request](https://github.com/toggl/toggl-button/pulls). It would be great if you would add a screenshot and description of where in the tool the toggl button link should be visible. This simplifies the checking progress for Toggl Button developers. If all is good, it will be merged shortly.
 
