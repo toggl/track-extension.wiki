@@ -24,7 +24,7 @@
 ### Trac
 ![trac](https://cloud.githubusercontent.com/assets/842229/7767174/ec8ce4ec-0078-11e5-92ea-7eafee823c95.png)
 ### Trello
-![trello](https://cloud.githubusercontent.com/assets/842229/7767175/ec99c18a-0078-11e5-875b-e2b74716483f.png)
+![trello_v2](https://cloud.githubusercontent.com/assets/842229/12321148/4e859850-bab5-11e5-986e-d257d4ca5ae9.png)
 ### Wunderlist
 ![wunderlist](https://cloud.githubusercontent.com/assets/842229/7767052/08e63e0a-0078-11e5-82b5-d37e64ae40fb.png)
 ### Zendesk
