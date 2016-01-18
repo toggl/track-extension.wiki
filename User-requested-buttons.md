@@ -2,13 +2,14 @@ Here's the list of all integrations requested by our users. If you feel your cod
 
 * ~~Planbox (https://www.planbox.com/) [#107](https://github.com/toggl/toggl-button/issues/107) PR [#425](https://github.com/toggl/toggl-button/issues/425)~~
 * ~~Gingko (http://www.gingkoapp.com/) [#86](https://github.com/toggl/toggl-button/issues/86), PR [#418](https://github.com/toggl/toggl-button/issues/418)~~
-* IQTELL (http://www.iqtell.com/) [#86](https://github.com/toggl/toggl-button/issues/86)
+* ~~Google Inbox (https://www.google.com/inbox/) [#399](https://github.com/toggl/toggl-button/issues/399), PR [#422](https://github.com/toggl/toggl-button/issues/422)~~
 * ~~Google Keep (https://keep.google.com/) [#415](https://github.com/toggl/toggl-button/issues/415)~~
+* IQTELL (http://www.iqtell.com/) [#86](https://github.com/toggl/toggl-button/issues/86)
 * Freshdesk (https://www.freshdesk.com/)
 * Uservoice (https://www.uservoice.com)
 * Kanboard (http://kanboard.net/) [#329](https://github.com/toggl/toggl-button/issues/329)
 * Evernote (https://evernote.com/) [#286](https://github.com/toggl/toggl-button/issues/286)
 * SpiceWorks (http://www.spiceworks.com/) [#400](https://github.com/toggl/toggl-button/issues/400)
 * Basecamp 3 (https://basecamp.com/) [#383](https://github.com/toggl/toggl-button/issues/383)
-* ~~Google Inbox (https://www.google.com/inbox/) [#399](https://github.com/toggl/toggl-button/issues/399), PR [#422](https://github.com/toggl/toggl-button/issues/422)~~
+
 * Zube (https://zube.io/) [#409](https://github.com/toggl/toggl-button/issues/409)
