@@ -63,7 +63,7 @@ The script should look something like this:
         projectName: project
       });
 
-      $('.link-list').append(link);
+      $('.link-list').appendChild(link);
     });
 
 #### Let's go through it step by step:
