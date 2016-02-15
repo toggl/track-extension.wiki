@@ -4,7 +4,7 @@ Here's the list of all integrations requested by our users. If you feel your cod
 * ~~Gingko (http://www.gingkoapp.com/) [#86](https://github.com/toggl/toggl-button/issues/86), PR [#418](https://github.com/toggl/toggl-button/issues/418)~~
 * ~~Google Inbox (https://www.google.com/inbox/) [#399](https://github.com/toggl/toggl-button/issues/399), PR [#422](https://github.com/toggl/toggl-button/issues/422)~~
 * ~~Google Keep (https://keep.google.com/) [#415](https://github.com/toggl/toggl-button/issues/415)~~
-* ~~Evernote (https://evernote.com/) [#286](https://github.com/toggl/toggl-button/issues/286), PR [#426](https://github.com/toggl/toggl-button/issues/426) ~~
+* ~~Evernote (https://evernote.com/) [#286](https://github.com/toggl/toggl-button/issues/286), PR [#426](https://github.com/toggl/toggl-button/issues/426)~~
 * ~~Freshdesk (https://www.freshdesk.com/), PR [#455](https://github.com/toggl/toggl-button/issues/455)~~
 * IQTELL (http://www.iqtell.com/) [#86](https://github.com/toggl/toggl-button/issues/86)
 * Uservoice (https://www.uservoice.com)
