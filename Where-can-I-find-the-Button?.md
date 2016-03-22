@@ -1,32 +1,48 @@
-
 ### Any.Do
 ![anydo](https://cloud.githubusercontent.com/assets/842229/7767148/db34595a-0078-11e5-9e67-74c16ce8704b.png)
+
 ### Asana
 <img width="1468" alt="new-asana" src="https://cloud.githubusercontent.com/assets/842229/10393695/c6c8df46-6e9a-11e5-9b14-9b1a2ac90ff6.png">
+
 ### Basecamp
 ![basecamp](https://cloud.githubusercontent.com/assets/842229/7767164/ec56a21a-0078-11e5-8a2f-352f5b1f5b61.png)
+
 ### Bitbucket
 ![bitbucket](https://cloud.githubusercontent.com/assets/842229/7767165/ec599c36-0078-11e5-8a0c-99d73a9130b3.png)
+
 ### Google Drive
 ![gdrive](https://cloud.githubusercontent.com/assets/842229/7767166/ec720424-0078-11e5-8fa3-d4c894c1d87b.png)
+
 ### Github
 ![github](https://cloud.githubusercontent.com/assets/842229/7767167/ec74347e-0078-11e5-9119-0cabe8813588.png)
+
 ### Pivotal Tracker
 ![pivotal1](https://cloud.githubusercontent.com/assets/842229/7767168/ec7f6e70-0078-11e5-9d9b-c5ab6d7cc6a4.png)
+
 ### Producteev
 ![producteev](https://cloud.githubusercontent.com/assets/842229/7767169/ec81ffdc-0078-11e5-8c0c-f599b797098c.png)
+
 ### Redbooth
+#### Modal
+![redbooth_modal](https://cloud.githubusercontent.com/assets/842229/13951692/61881b9c-f03b-11e5-99c8-a1684062c3ba.png)
+#### Sidebar
 ![redbooth](https://cloud.githubusercontent.com/assets/842229/7767170/ec8308d2-0078-11e5-8307-28e59010c0c7.png)
+
 ### Teamweek
 ![teamweek](https://cloud.githubusercontent.com/assets/842229/7767171/ec86008c-0078-11e5-9d1d-9b484d39ad74.png)
+
 ### Todoist
 ![todoist](https://cloud.githubusercontent.com/assets/842229/7767173/ec8b1be4-0078-11e5-93ad-3b4977513b79.png)
+
 ### Trac
 ![trac](https://cloud.githubusercontent.com/assets/842229/7767174/ec8ce4ec-0078-11e5-92ea-7eafee823c95.png)
+
 ### Trello
 ![trello_v2](https://cloud.githubusercontent.com/assets/842229/12321148/4e859850-bab5-11e5-986e-d257d4ca5ae9.png)
+
 ### Wunderlist
 ![wunderlist](https://cloud.githubusercontent.com/assets/842229/7767052/08e63e0a-0078-11e5-82b5-d37e64ae40fb.png)
+
 ### Zendesk
 ![zendesk](https://cloud.githubusercontent.com/assets/842229/7767224/5882a7fe-0079-11e5-80b4-7443c469af87.png)
 
@@ -35,69 +51,177 @@
 ![taiga_detail](https://cloud.githubusercontent.com/assets/842229/6000617/92cfa290-aae8-11e4-8e5f-9acfd6935c5b.png)
 #### Backlog view
 ![taiga_backlog](https://cloud.githubusercontent.com/assets/842229/6000620/97260d5c-aae8-11e4-80bf-011a9a9080a3.png)
+
 ### HabitRPG
 ![habitrpg](https://cloud.githubusercontent.com/assets/842229/6000618/92d2f1e8-aae8-11e4-865f-03d8e3ba4fc0.png)
+
 ### Podio
 ![podio](https://cloud.githubusercontent.com/assets/842229/5863813/ed2a1250-a284-11e4-9046-4071299545ff.png)
+
 ### JIRA
 ![jira](https://cloud.githubusercontent.com/assets/842229/6038469/f7deab3a-ac65-11e4-81dd-5bf89f792a43.png)
+
 ### Countersoft Gemini
 ![gemini](https://cloud.githubusercontent.com/assets/842229/6148609/b0f0b3f2-b20b-11e4-85bd-9b30cc227aa8.png)
+
 ### Drupal issue tracker
 ![drupal](https://cloud.githubusercontent.com/assets/842229/6148610/b10d2d8e-b20b-11e4-86f0-0d8f75e83ca6.png)
+
 ### Esa.io
 ![esa](https://cloud.githubusercontent.com/assets/842229/6148611/b11fdde4-b20b-11e4-81d4-8510f5abe222.png)
+
 ### Google mail
 ![gmail](https://cloud.githubusercontent.com/assets/842229/6148750/bf64a9f6-b20c-11e4-90e9-9edda05b4a89.png)
+
 ### Redmine
 ![redmine](https://cloud.githubusercontent.com/assets/842229/6245396/0015ffc2-b767-11e4-8f81-1bfe0f340876.png)
+
 ### Toodledo
 ![toodledo](https://cloud.githubusercontent.com/assets/842229/6245688/be7631b0-b769-11e4-9041-38c5b9bfef86.png)
+
 ### Help Scout
 ![helpscout](https://cloud.githubusercontent.com/assets/842229/6246095/dbb2afe8-b76d-11e4-9d47-221315c883cd.png)
+
 ### Youtrack
+#### Issue detail view
 ![youtrack](https://cloud.githubusercontent.com/assets/842229/6438725/8895e62a-c0d4-11e4-9354-19c6a30ae96b.png)
+#### Agile Board
+![youtrack_agile_board](https://cloud.githubusercontent.com/assets/842229/13952110/34d53c68-f03d-11e5-8094-39d09fa0b617.png)
 ### Sprint.ly
 ![sprintly](https://cloud.githubusercontent.com/assets/842229/6441106/107767d6-c0ed-11e4-81b0-0f3babf12ae3.png)
+
 ### GetFlow
 ![getflow](https://cloud.githubusercontent.com/assets/842229/6441134/6b7af77e-c0ed-11e4-89b6-63fe3e65e95b.png)
+
 ### TestRail
 ![testrail](https://cloud.githubusercontent.com/assets/842229/7767040/e99d5ace-0077-11e5-9fd0-1ad66fe97835.png)
 
-##Bam bam 
-####Bam bam Detail view
+### Bam bam 
+#### Bam bam Detail view
 <img width="1303" alt="bambam-detail" src="https://cloud.githubusercontent.com/assets/842229/8650992/1dd856c4-297f-11e5-8401-da62a9c4f1fa.png">
-####Bam bamList view
+#### Bam bamList view
 <img width="1303" alt="bambam-overview" src="https://cloud.githubusercontent.com/assets/842229/8650990/1dcfda58-297f-11e5-9f1e-1c15cdd53e73.png">
-###Bugzilla
+
+### Bugzilla
 <img width="1303" alt="bugzilla" src="https://cloud.githubusercontent.com/assets/842229/8650991/1dd677c8-297f-11e5-8e69-9d0c80b813c2.png">
-###Breeze
-####Breeze List view
+
+### Breeze
+#### Breeze List view
 <img width="1303" alt="breeze-overview" src="https://cloud.githubusercontent.com/assets/842229/8650996/1def5a5e-297f-11e5-87b6-52a8dc876a14.png">
 
-####Breeze Detail view
+#### Breeze Detail view
 <img width="1303" alt="breeze-detail" src="https://cloud.githubusercontent.com/assets/842229/8650993/1ddd5e80-297f-11e5-9b30-41e87350dfb3.png">
 
-###GQueues
+### GQueues
 <img width="1303" alt="gqueues" src="https://cloud.githubusercontent.com/assets/842229/8650994/1de35f42-297f-11e5-88c5-613041457386.png">
 
-###Wrike
+### Wrike
 <img width="1468" alt="wrike" src="https://cloud.githubusercontent.com/assets/842229/10393694/c6a8e36c-6e9a-11e5-8cd8-64fbca65460a.png">
 
-###Codeable
+### Codeable
 <img width="1001" alt="bildschirmfoto 2015-07-21 um 21 30 28" src="https://cloud.githubusercontent.com/assets/865311/8810519/c7c1755a-2fef-11e5-99bc-137282acda0b.png">
 
-###Assembla
+### Assembla
 ![assembla](https://cloud.githubusercontent.com/assets/842229/12017296/717eee7a-ad5d-11e5-9b07-094f5fdb7bdb.png)
 
-###Waffle.io
+### Waffle.io
 <img width="1369" alt="waffle io" src="https://cloud.githubusercontent.com/assets/842229/9305549/eab2ef06-44fa-11e5-84a8-47e7d5ca6b3d.png">
 
-###Salesforce
-####Salesforce Task List view
+### Salesforce
+#### Salesforce Task List view
 ![salesforce_list](https://cloud.githubusercontent.com/assets/842229/10479069/66841cd0-726a-11e5-8544-85809e9c5a27.png)
-####Salesforce Task detail view
+#### Salesforce Task detail view
 ![salesforce_detail](https://cloud.githubusercontent.com/assets/842229/10479068/6683406c-726a-11e5-8b18-51f2420a98ec.png)
 
 ### GitLab
 ![screen shot 2015-10-16 at 14 23 47](https://cloud.githubusercontent.com/assets/842229/10540551/aabd53d2-7411-11e5-94f9-0ed8d9c7a091.png)
+
+### GetFlow
+![getflow](https://cloud.githubusercontent.com/assets/842229/13951691/617e69f8-f03b-11e5-94ad-aa180ab0b092.png)
+
+### Phabricator
+#### Details view
+![phafricator_details](https://cloud.githubusercontent.com/assets/842229/13952130/53511e82-f03d-11e5-8ffa-fcfb8491decf.png)
+#### Workboard view
+![phabricator_workboard](https://cloud.githubusercontent.com/assets/842229/13951694/618fff7e-f03b-11e5-8b5e-0e3ed78beb6a.png)
+
+### Visual Studio Online
+![visual_studio_online](https://cloud.githubusercontent.com/assets/842229/13951695/6193c316-f03b-11e5-8ec9-2abe8c58c1f4.png)
+
+### Target Process
+![target_process](https://cloud.githubusercontent.com/assets/842229/13951696/619541e6-f03b-11e5-942a-d191cd4d4757.png)
+
+### ProWorkflow
+![proworkflow](https://cloud.githubusercontent.com/assets/842229/13951697/619f9b82-f03b-11e5-9403-358a755bf489.png)
+
+### Mantishub
+![mantishub](https://cloud.githubusercontent.com/assets/842229/13951699/61b0deba-f03b-11e5-8d7e-b804671ac505.png)
+
+### Evernote
+![evernote](https://cloud.githubusercontent.com/assets/842229/13951698/61b012f0-f03b-11e5-9235-6b6c00a85f79.png)
+
+### Remember The Milk
+![rememberthemilk](https://cloud.githubusercontent.com/assets/842229/13951700/61b1efbc-f03b-11e5-9529-b567d6d005fd.png)
+
+### SourceLair
+Start button is at the bottom right corner of the app
+![sourcelair](https://cloud.githubusercontent.com/assets/842229/13951701/61b60476-f03b-11e5-94a3-d57f5682d17a.png)
+
+### LiquidPlanner
+![liquidplanner](https://cloud.githubusercontent.com/assets/842229/13951702/61b888a4-f03b-11e5-9020-28009a0c79a6.png)
+
+### Wordpress
+![wordpress_](https://cloud.githubusercontent.com/assets/842229/13951703/61c0e292-f03b-11e5-8fb1-f84948a03b31.png)
+
+### Kanbanery
+![kanbanery_](https://cloud.githubusercontent.com/assets/842229/13951704/61d14542-f03b-11e5-8f78-3460cb1609c7.png)
+
+### Google Inbox
+![inbox](https://cloud.githubusercontent.com/assets/842229/13951705/61d4ab10-f03b-11e5-9f87-d2b087520d72.png)
+
+### Slack
+![slack](https://cloud.githubusercontent.com/assets/842229/13951706/61d9cab4-f03b-11e5-937c-16a789ad704f.png)
+
+### Sunrise Calendar
+![sunrise_calendar_](https://cloud.githubusercontent.com/assets/842229/13951707/61def7b4-f03b-11e5-925f-76dad9e71014.png)
+
+### Confluence
+![confluence_atlassian](https://cloud.githubusercontent.com/assets/842229/13951708/61e25e40-f03b-11e5-895a-c4217d76199a.png)
+
+### Newsletter2go
+![newsletter2go](https://cloud.githubusercontent.com/assets/842229/13951709/61e9b5f0-f03b-11e5-91bc-e0ba6effae47.png)
+
+### eProject.me
+![eproject](https://cloud.githubusercontent.com/assets/842229/13951710/61f4e308-f03b-11e5-90ab-9ae7b4eaa202.png)
+
+### Freshdesk
+![freshdesk](https://cloud.githubusercontent.com/assets/842229/13951711/61f8c842-f03b-11e5-9481-5879d34295c7.png)
+
+### Cloudes.me
+![cloudes me](https://cloud.githubusercontent.com/assets/842229/13951712/61ff15c6-f03b-11e5-8ced-9dbc738f2d94.png)
+
+### OTRS
+#### Edit view
+![otrs_edit](https://cloud.githubusercontent.com/assets/842229/13951714/62113b52-f03b-11e5-9f76-16b4efc042ff.png)
+#### Main view
+![otrs](https://cloud.githubusercontent.com/assets/842229/13951715/6211fd6c-f03b-11e5-84d1-7d701322c759.png)
+
+### Doit.im 
+#### Project edit view
+![doit_project_edit](https://cloud.githubusercontent.com/assets/842229/13951716/621f133a-f03b-11e5-922c-a3a5d857ff9f.png)
+#### List view
+![doit_list](https://cloud.githubusercontent.com/assets/842229/13951717/6221079e-f03b-11e5-9a6e-fb2286adeda5.png)
+#### Task detail view
+![doit](https://cloud.githubusercontent.com/assets/842229/13951718/622d89e2-f03b-11e5-85c3-cbeb6616cead.png)
+
+### Zoho Books
+#### Invoice view
+![zoho_books_invoice](https://cloud.githubusercontent.com/assets/842229/13951719/623a2814-f03b-11e5-94c8-77c007c6ec54.png)
+#### Estimate view
+![zoho_books_estimate](https://cloud.githubusercontent.com/assets/842229/13951720/6243fe84-f03b-11e5-8879-6468b763394e.png)
+
+### Planbox
+![planbox](https://cloud.githubusercontent.com/assets/842229/13951721/62488846-f03b-11e5-9168-c1a871c6246e.png)
+
+### Gingko App
+![gingkoapp](https://cloud.githubusercontent.com/assets/842229/13951723/6252ecbe-f03b-11e5-8f5c-92655880ea01.png)
