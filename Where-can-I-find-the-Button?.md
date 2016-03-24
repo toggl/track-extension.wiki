@@ -234,3 +234,7 @@ Start button is at the bottom right corner of the app
 ![teamwork_task_list](https://cloud.githubusercontent.com/assets/842229/13989821/aeb6c1fe-f11a-11e5-9226-211aec492618.png)
 #### Task Details
 ![teamwork_task_detail](https://cloud.githubusercontent.com/assets/842229/13989822/aeb95338-f11a-11e5-9676-73d6e7410d45.png)
+
+### SmartBoard
+
+![smartboard_cl](https://cloud.githubusercontent.com/assets/842229/14012391/18d60c82-f1ae-11e5-9ece-4beca60a0607.png)
