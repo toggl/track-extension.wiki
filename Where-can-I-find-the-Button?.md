@@ -243,3 +243,10 @@ Start button is at the bottom right corner of the app
 
 ### Unfuddle
 ![unfuddle](https://cloud.githubusercontent.com/assets/842229/14018407/4cf37f22-f1d6-11e5-8b79-50b198a1cf6d.png)
+
+### Open Project
+#### Listing view
+![openproject_list_view](https://cloud.githubusercontent.com/assets/842229/14044180/10b8535a-f296-11e5-914d-fadcc4cecdf9.png)
+#### Detail View
+![openproject_detail](https://cloud.githubusercontent.com/assets/842229/14044192/37d9c874-f296-11e5-988f-ddf73e725e63.png)
+
