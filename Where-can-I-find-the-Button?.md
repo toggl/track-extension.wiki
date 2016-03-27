@@ -250,3 +250,5 @@ Start button is at the bottom right corner of the app
 #### Detail View
 ![openproject_detail](https://cloud.githubusercontent.com/assets/842229/14044192/37d9c874-f296-11e5-988f-ddf73e725e63.png)
 
+### Xero
+![xero](https://cloud.githubusercontent.com/assets/842229/14064185/57c122a6-f401-11e5-9823-c60dd4190e9a.png)
