@@ -255,3 +255,9 @@ Start button is at the bottom right corner of the app
 
 ### Worksection
 ![worksection](https://cloud.githubusercontent.com/assets/842229/14064247/0a894e34-f404-11e5-8235-331edf722f6c.png)
+
+### SifterApp
+#### Issues listing view
+![sifterapp_listing](https://cloud.githubusercontent.com/assets/842229/14077924/c74ede26-f4f9-11e5-9e03-4401728e9cd5.png)
+#### Issue detail view
+![sifterapp_detail](https://cloud.githubusercontent.com/assets/842229/14077923/c747615a-f4f9-11e5-8dec-68121b3ff80e.png)
