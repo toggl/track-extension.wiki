@@ -155,7 +155,10 @@
 ![proworkflow](https://cloud.githubusercontent.com/assets/842229/13951697/619f9b82-f03b-11e5-9403-358a755bf489.png)
 
 ### Mantishub
+#### Regular UI
 ![mantishub](https://cloud.githubusercontent.com/assets/842229/13951699/61b0deba-f03b-11e5-8d7e-b804671ac505.png)
+#### Classic UI
+![mantishub_classic](https://cloud.githubusercontent.com/assets/842229/14078621/f44cbe38-f4ff-11e5-94db-1526c61d2c4a.png)
 
 ### Evernote
 ![evernote](https://cloud.githubusercontent.com/assets/842229/13951698/61b012f0-f03b-11e5-9235-6b6c00a85f79.png)
