@@ -264,3 +264,11 @@ Start button is at the bottom right corner of the app
 ![sifterapp_listing](https://cloud.githubusercontent.com/assets/842229/14077924/c74ede26-f4f9-11e5-9e03-4401728e9cd5.png)
 #### Issue detail view
 ![sifterapp_detail](https://cloud.githubusercontent.com/assets/842229/14077923/c747615a-f4f9-11e5-8dec-68121b3ff80e.png)
+
+### Zube
+#### Board view
+![zube_board_view](https://cloud.githubusercontent.com/assets/842229/14103318/3b96ea5e-f5a8-11e5-9aad-34310f8c0461.png)
+#### Modal view
+![zube_modal](https://cloud.githubusercontent.com/assets/842229/14103301/23c7153e-f5a8-11e5-8ba3-e4af6e08a39b.png)
+#### Ticket detail view
+![zube_ticket_detail](https://cloud.githubusercontent.com/assets/842229/14103303/23c82780-f5a8-11e5-943d-5110e4c03167.png)
