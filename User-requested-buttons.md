@@ -6,10 +6,10 @@ Here's the list of all integrations requested by our users. If you feel your cod
 * ~~Google Keep (https://keep.google.com/) [#415](https://github.com/toggl/toggl-button/issues/415)~~
 * ~~Evernote (https://evernote.com/) [#286](https://github.com/toggl/toggl-button/issues/286), PR [#426](https://github.com/toggl/toggl-button/issues/426)~~
 * ~~Freshdesk (https://www.freshdesk.com/), PR [#455](https://github.com/toggl/toggl-button/issues/455)~~
+* ~~Zube (https://zube.io/) [#409](https://github.com/toggl/toggl-button/issues/409)~~
 * IQTELL (http://www.iqtell.com/) [#86](https://github.com/toggl/toggl-button/issues/86)
 * Uservoice (https://www.uservoice.com)
 * Kanboard (http://kanboard.net/) [#329](https://github.com/toggl/toggl-button/issues/329)
 * SpiceWorks (http://www.spiceworks.com/) [#400](https://github.com/toggl/toggl-button/issues/400)
 * Basecamp 3 (https://basecamp.com/) [#383](https://github.com/toggl/toggl-button/issues/383)
-* Zube (https://zube.io/) [#409](https://github.com/toggl/toggl-button/issues/409)
 * TeamSupport (https://www.teamsupport.com/) [#409](https://github.com/toggl/toggl-button/issues/497)
