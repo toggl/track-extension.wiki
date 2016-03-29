@@ -12,3 +12,4 @@ Here's the list of all integrations requested by our users. If you feel your cod
 * SpiceWorks (http://www.spiceworks.com/) [#400](https://github.com/toggl/toggl-button/issues/400)
 * Basecamp 3 (https://basecamp.com/) [#383](https://github.com/toggl/toggl-button/issues/383)
 * Zube (https://zube.io/) [#409](https://github.com/toggl/toggl-button/issues/409)
+* TeamSupport (https://www.teamsupport.com/) [#409](https://github.com/toggl/toggl-button/issues/497)
