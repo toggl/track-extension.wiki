@@ -272,3 +272,9 @@ Start button is at the bottom right corner of the app
 ![zube_modal](https://cloud.githubusercontent.com/assets/842229/14103301/23c7153e-f5a8-11e5-8ba3-e4af6e08a39b.png)
 #### Ticket detail view
 ![zube_ticket_detail](https://cloud.githubusercontent.com/assets/842229/14103303/23c82780-f5a8-11e5-943d-5110e4c03167.png)
+
+### AgenoCRM
+![agenocrm](https://cloud.githubusercontent.com/assets/842229/14355010/3879bf1c-fce8-11e5-973f-9ba4eadb4e98.png)
+
+### MiniCRM
+![minicrm](https://cloud.githubusercontent.com/assets/842229/14355009/38780a1e-fce8-11e5-9404-c9b7c39974e7.png)
