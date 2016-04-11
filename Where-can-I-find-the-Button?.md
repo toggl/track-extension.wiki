@@ -281,7 +281,6 @@ Start button is at the bottom right corner of the app
 
 ### Google Calendar
 #### Detail view
-![gcalendar](https://cloud.githubusercontent.com/assets/842229/14418846/280487fe-ffca-11e5-821c-7c561c6d004a.png)
+![gcalendar_detail](https://cloud.githubusercontent.com/assets/842229/14420729/50ac4b4a-ffd6-11e5-8788-cb920aefef56.png)
 #### Popup view
 ![gcalendar_popup](https://cloud.githubusercontent.com/assets/842229/14420568/81e6a6a2-ffd5-11e5-9996-34369214fbb3.png)
-
