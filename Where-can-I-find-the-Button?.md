@@ -284,3 +284,7 @@ Start button is at the bottom right corner of the app
 ![gcalendar_detail](https://cloud.githubusercontent.com/assets/842229/14420729/50ac4b4a-ffd6-11e5-8788-cb920aefef56.png)
 #### Popup view
 ![gcalendar_popup](https://cloud.githubusercontent.com/assets/842229/14420568/81e6a6a2-ffd5-11e5-9996-34369214fbb3.png)
+
+### Salesforce Lightning
+![salesforce_lightning](https://cloud.githubusercontent.com/assets/842229/15008062/3296d194-11e6-11e6-8325-f7735390dfb8.png)
+
