@@ -1,51 +1,32 @@
-**Since version 1.0 this tutorial is out of date. We will write tutorial with new instructions soon.**
+This is a by example type of tutorial about how to add integration of a new tool to Toggl Button Chrome extension.
 
-
-This is a by example type of tutorial about how to add integration of a new tool to Toggl Button extension.
-
-As an example I'm going to go through the process of adding an integration named SuperCoolTool (with url https://www.supercooltool.com) to Toggl Button extension.
+As an example I'm going to go through the process of adding an integration named SuperCoolTool (with url https://www.supercooltool.com) to Toggl Button.
 
 
 ### Clone the Toggl Button repo  
     
     git clone git@github.com:toggl/toggl-button.git
 
-### Add your new tool information to manifest.json
+### Add reference of the new tool
 
-Add url permission:
+Add reference to `origins.js` file located in `src/scripts`.
 
-    "permissions": [
-      "tabs",
-      "*://*.toggl.com/*",
-      "*://*.teamweek.com/*",
-      "*://*.supercooltool.com/*",
-      ...
+Add new line to the list. Try to keep the alphabetical order. The line should look something like this.
 
-Add common content script matching:
+`"supercooltool.com": {"url": "*://*.supercooltool.com/*", "name": "Supercooltool"},`
 
-    "content_scripts": [
-    {
-      "matches": [
-        "*://*.teamweek.com/*",
-        ...
-       "*://*.supercooltool.com/*"
-      ]
-    },
+If your tool does not have public url that people use it with leave the url parameter empty.
 
-Add service specific content script matching:
+Note that the name in this line is used to fetch the file we will create in next step.
 
-    {
-      "matches": ["*://*.supercooltool.com/*",],
-      "js": ["scripts/content/supercooltool.js"]
-    },
+If name is "Super Cool Tool" it will translate to `super-cool-tool.js`.
+If name is "SuperCoolTool" it will translate to `supercooltool.js`.
+and so on ...
 
-### Create contents script for adding button to the service's web page
 
-Create the file that you referenced in the manifest file. In our case it is named `supercooltool.js`
+### Create content script for adding button to the service's web page
 
-We create it into the path:
-
- `src/scripts/content/supercooltool.js`
+Create the file to 'src/scripts/content'. In our case it is named `supercooltool.js`
 
 This is the script that determines where the Toggl button is displayed on the page and how it functions.
 
@@ -125,22 +106,16 @@ There's three places you have to add your tool here. Right at the bottom there i
 Add you tool url after the last tool. 
 If the last tool is:
 
-`  [27]: https://www.toodledo.com/`
+`  [83]: https://rindle.com/`
 
 add your tool to the next line
 
-`  [28]: https://www.supercooltool.com/`
+`  [84]: https://www.supercooltool.com/`
 
 Now there are two more places where all the tools are listed add your tool name there like this:
 
-` - [SuperCoolTool][27]`
+` - [SuperCoolTool][84]`
 
 _Please use `git squash` and merge all your commits into one commit. This keeps the git log more compact and clear._
 
 If you have done all that you are ready to submit a [pull request](https://github.com/toggl/toggl-button/pulls). It would be great if you would add a screenshot and description of where in the tool the toggl button link should be visible. This simplifies the checking progress for Toggl Button developers. If all is good, it will be merged shortly.
-
-### Some user created service integration examples
-
-* [Toodledo](https://github.com/toggl/toggl-button/pull/148)
-* [Zendesk](https://github.com/toggl/toggl-button/pull/79)
-* [YouTrack](https://github.com/toggl/toggl-button/pull/60)
