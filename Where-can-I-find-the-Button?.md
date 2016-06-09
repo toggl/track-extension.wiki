@@ -288,3 +288,8 @@ Start button is at the bottom right corner of the app
 ### Salesforce Lightning
 ![salesforce_lightning](https://cloud.githubusercontent.com/assets/842229/15008062/3296d194-11e6-11e6-8325-f7735390dfb8.png)
 
+### Rindle
+![rindle](https://cloud.githubusercontent.com/assets/842229/15922962/2637e668-2e33-11e6-9c7e-d3ea97f6c7ce.png)
+
+### Bitrix24
+![bitrix24](https://cloud.githubusercontent.com/assets/842229/15922963/263aca22-2e33-11e6-981d-f5a2172c6724.png)
