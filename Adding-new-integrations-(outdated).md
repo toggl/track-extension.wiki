@@ -1,3 +1,6 @@
+**Since version 1.0 this tutorial is out of date. We will write tutorial with new instructions soon.**
+
+
 This is a by example type of tutorial about how to add integration of a new tool to Toggl Button extension.
 
 As an example I'm going to go through the process of adding an integration named SuperCoolTool (with url https://www.supercooltool.com) to Toggl Button extension.
