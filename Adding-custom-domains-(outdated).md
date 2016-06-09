@@ -1,3 +1,7 @@
+**Since version 1.0 this is obsolete. Users can define custom domains from the extensions settings "Permissions" tab without any coding.**
+
+
+
 This is a by example type of tutorial about how to add your custom domain to Toggl Button extension.
 
 As an example let's say I have my Teamweek service on a domain called planning.mycompany.com instead of teamweek.com.
