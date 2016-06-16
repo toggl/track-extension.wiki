@@ -6,3 +6,4 @@
 - Dropdown menu upgrade [#346](https://github.com/toggl/toggl-button/issues/346), [#366](https://github.com/toggl/toggl-button/issues/366)
 - Connectivity indicators ( show when websocket is down ) [#357](https://github.com/toggl/toggl-button/issues/357)
 - Manual mode implementation ( Based on WakaTime data, etc) [#385](https://github.com/toggl/toggl-button/issues/385)
+- Signup/No user mode
