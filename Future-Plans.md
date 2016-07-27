@@ -1,4 +1,5 @@
 # Future
+- In default settings; The default project should have the option for it to be set to the last project used.
 - Add billable flag display and editing [#348](https://github.com/toggl/toggl-button/issues/348)
 - Add billable and tags icon to dropdown timer [#365](https://github.com/toggl/toggl-button/issues/365)
 - New features notification and page [#374](https://github.com/toggl/toggl-button/issues/374)
