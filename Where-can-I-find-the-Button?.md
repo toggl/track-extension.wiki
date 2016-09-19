@@ -300,3 +300,10 @@ Start button is at the bottom right corner of the app
 ### Workfront
 ![workfront_](https://cloud.githubusercontent.com/assets/842229/18247331/96aa1ad8-737a-11e6-8342-494b493a0144.png)
 
+### OnlyOffice
+#### Project view
+Start timer link for tasks
+![onlyoffice_project_view](https://cloud.githubusercontent.com/assets/842229/18626149/d392152c-7e5b-11e6-9bc5-743aa81d1752.png)
+#### Task Detail view
+Start timer link for task and subtask(s)
+![onlyoffice_subtask](https://cloud.githubusercontent.com/assets/842229/18626148/d2fd3e34-7e5b-11e6-95d0-e609f5cb1783.png)
