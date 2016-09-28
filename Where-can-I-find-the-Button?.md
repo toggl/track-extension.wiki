@@ -307,3 +307,6 @@ Start timer link for tasks
 #### Task Detail view
 Start timer link for task and subtask(s)
 ![onlyoffice_subtask](https://cloud.githubusercontent.com/assets/842229/18626148/d2fd3e34-7e5b-11e6-95d0-e609f5cb1783.png)
+
+### MeisterTask
+![meistertask](https://cloud.githubusercontent.com/assets/842229/18910238/c575b054-857f-11e6-9cf2-760fbdf8fa27.png)
