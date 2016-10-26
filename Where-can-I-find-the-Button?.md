@@ -129,9 +129,13 @@
 
 ### Salesforce
 #### Salesforce Task List view
-![salesforce_list](https://cloud.githubusercontent.com/assets/842229/10479069/66841cd0-726a-11e5-8544-85809e9c5a27.png)
+![screen shot 2016-10-26 at 13 55 52](https://cloud.githubusercontent.com/assets/842229/19723586/929c1158-9b84-11e6-993d-d296a3b53e6a.png)
+
 #### Salesforce Task detail view
 ![salesforce_detail](https://cloud.githubusercontent.com/assets/842229/10479068/6683406c-726a-11e5-8b18-51f2420a98ec.png)
+
+### Salesforce Lightning
+![salesforce_lightning](https://cloud.githubusercontent.com/assets/842229/15008062/3296d194-11e6-11e6-8325-f7735390dfb8.png)
 
 ### GitLab
 ![screen shot 2015-10-16 at 14 23 47](https://cloud.githubusercontent.com/assets/842229/10540551/aabd53d2-7411-11e5-94f9-0ed8d9c7a091.png)
@@ -284,9 +288,6 @@ Start button is at the bottom right corner of the app
 ![gcalendar_detail](https://cloud.githubusercontent.com/assets/842229/14420729/50ac4b4a-ffd6-11e5-8788-cb920aefef56.png)
 #### Popup view
 ![gcalendar_popup](https://cloud.githubusercontent.com/assets/842229/14420568/81e6a6a2-ffd5-11e5-9996-34369214fbb3.png)
-
-### Salesforce Lightning
-![salesforce_lightning](https://cloud.githubusercontent.com/assets/842229/15008062/3296d194-11e6-11e6-8325-f7735390dfb8.png)
 
 ### Rindle
 ![rindle](https://cloud.githubusercontent.com/assets/842229/15922962/2637e668-2e33-11e6-9c7e-d3ea97f6c7ce.png)
