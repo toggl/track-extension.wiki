@@ -41,9 +41,9 @@
 ### Redbooth
 
 <details><summary>Show screenshots</summary>
-#### Modal
+_Modal_
 ![redbooth_modal](https://cloud.githubusercontent.com/assets/842229/13951692/61881b9c-f03b-11e5-99c8-a1684062c3ba.png)
-#### Sidebar
+_Sidebar_
 ![redbooth](https://cloud.githubusercontent.com/assets/842229/7767170/ec8308d2-0078-11e5-8307-28e59010c0c7.png)
 </details>
 
@@ -79,9 +79,9 @@
 
 ### Taiga
 <details><summary>Show screenshots</summary>
-#### Task detail view
+_Task detail view_
 ![taiga_detail](https://cloud.githubusercontent.com/assets/842229/6000617/92cfa290-aae8-11e4-8e5f-9acfd6935c5b.png)
-#### Backlog view
+_Backlog view_
 ![taiga_backlog](https://cloud.githubusercontent.com/assets/842229/6000620/97260d5c-aae8-11e4-80bf-011a9a9080a3.png)
 </details>
 
@@ -137,9 +137,9 @@
 
 ### Youtrack
 <details><summary>Show screenshots</summary>
-#### Issue detail view
+_Issue detail view_
 ![youtrack](https://cloud.githubusercontent.com/assets/842229/6438725/8895e62a-c0d4-11e4-9354-19c6a30ae96b.png)
-#### Agile Board
+_Agile Board_
 ![youtrack_agile_board](https://cloud.githubusercontent.com/assets/842229/13952110/34d53c68-f03d-11e5-8094-39d09fa0b617.png)
 </details>
 
@@ -160,9 +160,9 @@
 
 ### Bam bam
 <details><summary>Show screenshots</summary>
-#### Bam bam Detail view
+_Bam bam Detail view_
 <img width="1303" alt="bambam-detail" src="https://cloud.githubusercontent.com/assets/842229/8650992/1dd856c4-297f-11e5-8401-da62a9c4f1fa.png">
-#### Bam bamList view
+_Bam bamList view_
 <img width="1303" alt="bambam-overview" src="https://cloud.githubusercontent.com/assets/842229/8650990/1dcfda58-297f-11e5-9f1e-1c15cdd53e73.png">
 </details>
 
@@ -172,10 +172,10 @@
 
 ### Breeze
 <details><summary>Show screenshots</summary>
-#### Breeze List view
+_Breeze List view_
 <img width="1303" alt="breeze-overview" src="https://cloud.githubusercontent.com/assets/842229/8650996/1def5a5e-297f-11e5-87b6-52a8dc876a14.png">
 
-#### Breeze Detail view
+_Breeze Detail view_
 <img width="1303" alt="breeze-detail" src="https://cloud.githubusercontent.com/assets/842229/8650993/1ddd5e80-297f-11e5-9b30-41e87350dfb3.png">
 </details>
 
@@ -207,10 +207,10 @@
 ### Salesforce
 <details><summary>Show screenshots</summary>
 
-#### Salesforce Task List view
+_Salesforce Task List view_
 ![screen shot 2016-10-26 at 13 55 52](https://cloud.githubusercontent.com/assets/842229/19723586/929c1158-9b84-11e6-993d-d296a3b53e6a.png)
 
-#### Salesforce Task detail view
+_Salesforce Task detail view_
 ![salesforce_detail](https://cloud.githubusercontent.com/assets/842229/10479068/6683406c-726a-11e5-8b18-51f2420a98ec.png)
 
 ### Salesforce Lightning
@@ -229,9 +229,9 @@
 
 ### Phabricator
 <details><summary>Show screenshots</summary>
-#### Details view
+_Details view_
 ![phafricator_details](https://cloud.githubusercontent.com/assets/842229/13952130/53511e82-f03d-11e5-8ffa-fcfb8491decf.png)
-#### Workboard view
+_Workboard view_
 ![phabricator_workboard](https://cloud.githubusercontent.com/assets/842229/13951694/618fff7e-f03b-11e5-8b5e-0e3ed78beb6a.png)
 </details>
 
@@ -252,9 +252,9 @@
 
 ### Mantishub
 <details><summary>Show screenshots</summary>
-#### Regular UI
+_Regular UI_
 ![mantishub](https://cloud.githubusercontent.com/assets/842229/13951699/61b0deba-f03b-11e5-8d7e-b804671ac505.png)
-#### Classic UI
+_Classic UI_
 ![mantishub_classic](https://cloud.githubusercontent.com/assets/842229/14078621/f44cbe38-f4ff-11e5-94db-1526c61d2c4a.png)
 </details>
 
@@ -328,29 +328,30 @@ Start button is at the bottom right corner of the app
 
 ### OTRS
 <details><summary>Show screenshots</summary>
-#### Edit view
+_Edit view_
 ![otrs_edit](https://cloud.githubusercontent.com/assets/842229/13951714/62113b52-f03b-11e5-9f76-16b4efc042ff.png)
-#### Main view
+_Main view_
 ![otrs](https://cloud.githubusercontent.com/assets/842229/13951715/6211fd6c-f03b-11e5-84d1-7d701322c759.png)
 </details>
 
 ### Doit.im
 <details><summary>Show screenshots</summary>
-#### Project edit view
+_Project edit view_
 ![doit_project_edit](https://cloud.githubusercontent.com/assets/842229/13951716/621f133a-f03b-11e5-922c-a3a5d857ff9f.png)
-#### List view
+_List view_
 ![doit_list](https://cloud.githubusercontent.com/assets/842229/13951717/6221079e-f03b-11e5-9a6e-fb2286adeda5.png)
-#### Task detail view
+_Task detail view_
 ![doit](https://cloud.githubusercontent.com/assets/842229/13951718/622d89e2-f03b-11e5-85c3-cbeb6616cead.png)
 </details>
 
 ### Zoho Books
 <details><summary>Show screenshots</summary>
-#### Invoice view
+_Invoice view_
 ![zoho_books_invoice](https://cloud.githubusercontent.com/assets/842229/13951719/623a2814-f03b-11e5-94c8-77c007c6ec54.png)
-#### Estimate view
+_Estimate view_
 ![zoho_books_estimate](https://cloud.githubusercontent.com/assets/842229/13951720/6243fe84-f03b-11e5-8879-6468b763394e.png)
 </details>
+
 ### Planbox
 ![planbox](https://cloud.githubusercontent.com/assets/842229/13951721/62488846-f03b-11e5-9168-c1a871c6246e.png)
 </details>
@@ -367,11 +368,12 @@ Start button is at the bottom right corner of the app
 
 ### TeamWork
 <details><summary>Show screenshots</summary>
-#### Tasks list
+_Tasks list_
 ![teamwork_task_list](https://cloud.githubusercontent.com/assets/842229/13989821/aeb6c1fe-f11a-11e5-9226-211aec492618.png)
-#### Task Details
+_Task Details_
 ![teamwork_task_detail](https://cloud.githubusercontent.com/assets/842229/13989822/aeb95338-f11a-11e5-9676-73d6e7410d45.png)
 </details>
+
 ### SmartBoard
 ![smartboard_cl](https://cloud.githubusercontent.com/assets/842229/14012391/18d60c82-f1ae-11e5-9ece-4beca60a0607.png)
 </details>
@@ -388,9 +390,9 @@ Start button is at the bottom right corner of the app
 
 ### Open Project
 <details><summary>Show screenshots</summary>
-#### Listing view
+_Listing view_
 ![openproject_list_view](https://cloud.githubusercontent.com/assets/842229/14044180/10b8535a-f296-11e5-914d-fadcc4cecdf9.png)
-#### Detail View
+_Detail View_
 ![openproject_detail](https://cloud.githubusercontent.com/assets/842229/14044192/37d9c874-f296-11e5-988f-ddf73e725e63.png)
 </details>
 
@@ -406,19 +408,19 @@ Start button is at the bottom right corner of the app
 
 ### SifterApp
 <details><summary>Show screenshots</summary>
-#### Issues listing view
+_Issues listing view_
 ![sifterapp_listing](https://cloud.githubusercontent.com/assets/842229/14077924/c74ede26-f4f9-11e5-9e03-4401728e9cd5.png)
-#### Issue detail view
+_Issue detail view_
 ![sifterapp_detail](https://cloud.githubusercontent.com/assets/842229/14077923/c747615a-f4f9-11e5-8dec-68121b3ff80e.png)
 </details>
 
 ### Zube
 <details><summary>Show screenshots</summary>
-#### Board view
+_Board view_
 ![zube_board_view](https://cloud.githubusercontent.com/assets/842229/14103318/3b96ea5e-f5a8-11e5-9aad-34310f8c0461.png)
-#### Modal view
+_Modal view_
 ![zube_modal](https://cloud.githubusercontent.com/assets/842229/14103301/23c7153e-f5a8-11e5-8ba3-e4af6e08a39b.png)
-#### Ticket detail view
+_Ticket detail view_
 ![zube_ticket_detail](https://cloud.githubusercontent.com/assets/842229/14103303/23c82780-f5a8-11e5-943d-5110e4c03167.png)
 </details>
 
@@ -434,9 +436,9 @@ Start button is at the bottom right corner of the app
 
 ### Google Calendar
 <details><summary>Show screenshots</summary>
-#### Detail view
+_Detail view_
 ![gcalendar_detail](https://cloud.githubusercontent.com/assets/842229/14420729/50ac4b4a-ffd6-11e5-8788-cb920aefef56.png)
-#### Popup view
+_Popup view_
 ![gcalendar_popup](https://cloud.githubusercontent.com/assets/842229/14420568/81e6a6a2-ffd5-11e5-9996-34369214fbb3.png)
 </details>
 
@@ -462,11 +464,11 @@ Start button is at the bottom right corner of the app
 
 ### OnlyOffice
 <details><summary>Show screenshots</summary>
-#### Project view
+_Project view_
 Start timer link for tasks
 
 ![onlyoffice_project_view](https://cloud.githubusercontent.com/assets/842229/18626149/d392152c-7e5b-11e6-9bc5-743aa81d1752.png)
-#### Task Detail view
+_Task Detail view_
 
 Start timer link for task and subtask(s)
 ![onlyoffice_subtask](https://cloud.githubusercontent.com/assets/842229/18626148/d2fd3e34-7e5b-11e6-95d0-e609f5cb1783.png)
