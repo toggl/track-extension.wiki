@@ -43,7 +43,10 @@
 ### Wunderlist
 ![wunderlist](https://cloud.githubusercontent.com/assets/842229/7767052/08e63e0a-0078-11e5-82b5-d37e64ae40fb.png)
 
-### Zendesk
+### Zendesk (new UI)
+![zendesk_new](https://cloud.githubusercontent.com/assets/842229/19856479/3bce2332-9f82-11e6-88f8-3324452a05e2.png)
+
+### Zendesk (old UI)
 ![zendesk](https://cloud.githubusercontent.com/assets/842229/7767224/5882a7fe-0079-11e5-80b4-7443c469af87.png)
 
 ### Taiga
@@ -154,6 +157,9 @@
 
 ### Target Process
 ![target_process](https://cloud.githubusercontent.com/assets/842229/13951696/619541e6-f03b-11e5-942a-d191cd4d4757.png)
+
+#### Target Process Table view
+![target_process_table](https://cloud.githubusercontent.com/assets/842229/19856474/34c4a64c-9f82-11e6-954c-1eaa642adf62.png)
 
 ### ProWorkflow
 ![proworkflow](https://cloud.githubusercontent.com/assets/842229/13951697/619f9b82-f03b-11e5-9403-358a755bf489.png)
