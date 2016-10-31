@@ -1,6 +1,7 @@
 ### Any.Do
+<details><summary>Screenshots</summary>
 ![anydo](https://cloud.githubusercontent.com/assets/842229/7767148/db34595a-0078-11e5-9e67-74c16ce8704b.png)
-
+</details>
 ### Asana
 <img width="1468" alt="new-asana" src="https://cloud.githubusercontent.com/assets/842229/10393695/c6c8df46-6e9a-11e5-9b14-9b1a2ac90ff6.png">
 
