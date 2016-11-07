@@ -61,6 +61,10 @@
 ![taiga_issue_list](https://cloud.githubusercontent.com/assets/842229/20059602/b554cf58-a4ff-11e6-8a9b-551659423a25.png)
 **Kanban view**
 ![taiga_kanban](https://cloud.githubusercontent.com/assets/842229/20059603/b567cca2-a4ff-11e6-8797-8c8ce76add51.png)
+**User story detail**
+![taiga_user_story_detail](https://cloud.githubusercontent.com/assets/842229/20059662/09daf034-a500-11e6-8772-780dda5c0364.png)
+
+
 
 
 ### Habitica
