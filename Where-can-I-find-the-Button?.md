@@ -205,7 +205,15 @@ Start button is at the bottom right corner of the app
 ![newsletter2go](https://cloud.githubusercontent.com/assets/842229/13951709/61e9b5f0-f03b-11e5-91bc-e0ba6effae47.png)
 
 ### eProject.me
-![eproject](https://cloud.githubusercontent.com/assets/842229/13951710/61f4e308-f03b-11e5-90ab-9ae7b4eaa202.png)
+
+**Home view**
+![eproject_home](https://cloud.githubusercontent.com/assets/842229/20058961/71ca5c1a-a4fc-11e6-85a8-e8630d0289be.png)
+
+**Task list**
+![eproject_task_list](https://cloud.githubusercontent.com/assets/842229/20058959/71c3e862-a4fc-11e6-92fb-68db4a061174.png)
+
+**Task detail**
+![eproject_task_detail](https://cloud.githubusercontent.com/assets/842229/20058960/71c68888-a4fc-11e6-8ae2-5894d966fe72.png)
 
 ### Freshdesk
 ![freshdesk](https://cloud.githubusercontent.com/assets/842229/13951711/61f8c842-f03b-11e5-9481-5879d34295c7.png)
