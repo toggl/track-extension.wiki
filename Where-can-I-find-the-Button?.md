@@ -55,7 +55,15 @@
 #### Backlog view
 ![taiga_backlog](https://cloud.githubusercontent.com/assets/842229/6000620/97260d5c-aae8-11e4-80bf-011a9a9080a3.png)
 
-### HabitRPG
+**Issue detail**
+![taiga_issue_detail](https://cloud.githubusercontent.com/assets/842229/20059601/b536dcd2-a4ff-11e6-8f14-ae066db47191.png)
+**Issues list**
+![taiga_issue_list](https://cloud.githubusercontent.com/assets/842229/20059602/b554cf58-a4ff-11e6-8a9b-551659423a25.png)
+**Kanban view**
+![taiga_kanban](https://cloud.githubusercontent.com/assets/842229/20059603/b567cca2-a4ff-11e6-8797-8c8ce76add51.png)
+
+
+### Habitica
 ![habitrpg](https://cloud.githubusercontent.com/assets/842229/6000618/92d2f1e8-aae8-11e4-865f-03d8e3ba4fc0.png)
 
 ### Podio
