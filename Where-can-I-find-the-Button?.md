@@ -50,19 +50,18 @@
 ![zendesk](https://cloud.githubusercontent.com/assets/842229/7767224/5882a7fe-0079-11e5-80b4-7443c469af87.png)
 
 ### Taiga
-#### Task detail view
-![taiga_detail](https://cloud.githubusercontent.com/assets/842229/6000617/92cfa290-aae8-11e4-8e5f-9acfd6935c5b.png)
-#### Backlog view
-![taiga_backlog](https://cloud.githubusercontent.com/assets/842229/6000620/97260d5c-aae8-11e4-80bf-011a9a9080a3.png)
 
-**Issue detail**
-![taiga_issue_detail](https://cloud.githubusercontent.com/assets/842229/20059601/b536dcd2-a4ff-11e6-8f14-ae066db47191.png)
-**Issues list**
-![taiga_issue_list](https://cloud.githubusercontent.com/assets/842229/20059602/b554cf58-a4ff-11e6-8a9b-551659423a25.png)
-**Kanban view**
-![taiga_kanban](https://cloud.githubusercontent.com/assets/842229/20059603/b567cca2-a4ff-11e6-8797-8c8ce76add51.png)
+**Backlog view**
+![taiga_backlog](https://cloud.githubusercontent.com/assets/842229/20059685/2cfddf86-a500-11e6-818e-a3e3731421a2.png)
 **User story detail**
 ![taiga_user_story_detail](https://cloud.githubusercontent.com/assets/842229/20059662/09daf034-a500-11e6-8772-780dda5c0364.png)
+**Issues list**
+![taiga_issue_list](https://cloud.githubusercontent.com/assets/842229/20059602/b554cf58-a4ff-11e6-8a9b-551659423a25.png)
+**Issue detail**
+![taiga_issue_detail](https://cloud.githubusercontent.com/assets/842229/20059601/b536dcd2-a4ff-11e6-8f14-ae066db47191.png)
+**Kanban view**
+![taiga_kanban](https://cloud.githubusercontent.com/assets/842229/20059603/b567cca2-a4ff-11e6-8797-8c8ce76add51.png)
+
 
 
 
