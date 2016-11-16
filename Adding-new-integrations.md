@@ -9,7 +9,7 @@ As an example I'm going to go through the process of adding an integration named
 
 ### Add reference of the new tool
 
-Add reference to `origins.js` file located in `src/scripts`.
+Add reference to `origins.json` file located in `src/scripts`.
 
 Add new line to the list. Try to keep the alphabetical order. The line should look something like this.
 
