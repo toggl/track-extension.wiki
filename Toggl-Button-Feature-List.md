@@ -1,25 +1,34 @@
-## On page
+## On web page
 
 * Start timer link
 * Context menu item (setting)
+
+## Extension icon
+
+* Shows online status
+* Shows offline status _(character x as icon label )_
+* Shows tracking status _(rad icon)_
+* Shows stopped status _(grey icon)_
+* Shows pomodoro progress _(red icon and circular progress meter)_
 
 ## Dropdown menu
 
 * Start timer
 * Stop timer
+* Continue latest
+* Show list of 5 latest unique entries
 * Edit running time entry
 * Open settings
 * Log out
 * Log in
-* ~~Log in with Google~~ (Not implemented)
 
 ## Edit Form
 
 * Description
 * Project select
 * Tag select
-* Task select (Shown only if selected project has tasks)
-* ~~Billable flag~~ (Not implemented)
+* Task select
+* Billable flag
 
 ## Settings
 
@@ -35,12 +44,19 @@
 * Idle detection
 * Stop timer automatically at workday end _(User can set time when timer is stopped)_
   * End of day time
+* Stop timer when browser is closed
+* Start timer when browser is opens
 
 ### Pomodoro Timer
-* Pomodoro mode enabled/disabled (set time and notification is shown when time has ended)
+* Pomodoro mode enabled/disabled _(set time and notification is shown when time has ended)_
   * Enable sound on Pomodoro time end
   * Pomodoro time interval in minutes
   * Stop time tracking when pomodoro time ends
+  * Pomodoro sound volume control
+
+### Permissions
+* Set tools you want to use _(checkbox in a list)_
+* Define custom domains
 
 
-_Version 0.9.1_
+_Version 1.0.18_
