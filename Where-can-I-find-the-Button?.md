@@ -342,3 +342,9 @@ Start timer link for task and subtask(s)
 
 ### Clubhouse.io
 ![clubhouse](https://cloud.githubusercontent.com/assets/842229/20340911/9abc362e-abec-11e6-9ba4-983d223f6556.png)
+
+### Teamleader
+![teamleader](https://cloud.githubusercontent.com/assets/842229/21501397/3c8a7fb4-cc50-11e6-90ad-165558078329.png)
+
+### Feedly
+![feedly](https://cloud.githubusercontent.com/assets/842229/21501398/3ca5f460-cc50-11e6-8100-6e59ed199e36.png)
