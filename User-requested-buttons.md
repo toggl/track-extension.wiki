@@ -8,7 +8,7 @@ Here's the list of all integrations requested by our users. If you feel your cod
 * ~~Freshdesk (https://www.freshdesk.com/), PR [#455](https://github.com/toggl/toggl-button/issues/455)~~
 * ~~Zube (https://zube.io/) [#409](https://github.com/toggl/toggl-button/issues/409)~~
 * ~~Basecamp 3 (https://basecamp.com/) [#383](https://github.com/toggl/toggl-button/issues/383)~~
-* Microsoft Planner (https://tasks.office.com)(https://tasks.office.com)
+* Microsoft Planner (https://tasks.office.com)
 * IQTELL (http://www.iqtell.com/) [#86](https://github.com/toggl/toggl-button/issues/86)
 * Uservoice (https://www.uservoice.com)
 * Kanboard (http://kanboard.net/) [#329](https://github.com/toggl/toggl-button/issues/329)
