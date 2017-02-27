@@ -13,4 +13,6 @@ Here's the list of all integrations requested by our users. If you feel your cod
 * Uservoice (https://www.uservoice.com)
 * Kanboard (http://kanboard.net/) [#329](https://github.com/toggl/toggl-button/issues/329)
 * SpiceWorks (http://www.spiceworks.com/) [#400](https://github.com/toggl/toggl-button/issues/400)
-* TeamSupport (https://www.teamsupport.com/) [#409](https://github.com/toggl/toggl-button/issues/497)
+* TeamSupport (https://www.teamsupport.com/) [#497](https://github.com/toggl/toggl-button/issues/497)
+* ReviewBoard (https://www.reviewboard.org/) [#762](https://github.com/toggl/toggl-button/issues/762)
+* Codebase (https://www.codebasehq.com/) [#740](https://github.com/toggl/toggl-button/issues/740)
