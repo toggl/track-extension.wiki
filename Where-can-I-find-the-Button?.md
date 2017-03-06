@@ -17,7 +17,7 @@
 ![gdrive](https://cloud.githubusercontent.com/assets/842229/7767166/ec720424-0078-11e5-8fa3-d4c894c1d87b.png)
 
 ### Github
-![github](https://cloud.githubusercontent.com/assets/842229/7767167/ec74347e-0078-11e5-9119-0cabe8813588.png)
+![github](https://cloud.githubusercontent.com/assets/1412705/23610762/1e0352a0-0274-11e7-9268-a3983f36cf72.png)
 
 ### Pivotal Tracker
 ![pivotal1](https://cloud.githubusercontent.com/assets/842229/7767168/ec7f6e70-0078-11e5-9d9b-c5ab6d7cc6a4.png)
