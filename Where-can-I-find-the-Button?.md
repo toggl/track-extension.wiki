@@ -19,6 +19,15 @@
 ### Github
 ![github](https://cloud.githubusercontent.com/assets/1412705/23610762/1e0352a0-0274-11e7-9268-a3983f36cf72.png)
 
+### Husky Marketing Planner
+![Husky Marketing Planner](https://user-images.githubusercontent.com/317674/26926039-9f237962-4c54-11e7-97e1-7eb164caf2c6.png)
+
+### Khan Academy
+![Khan Academy](https://user-images.githubusercontent.com/317674/26925818-e959f304-4c53-11e7-8e9b-597d3033f6b3.png)
+
+### Nozbe
+![Nozbe](https://user-images.githubusercontent.com/317674/26925649-4255c95c-4c53-11e7-8398-87003c4b1392.png)
+
 ### Pivotal Tracker
 ![pivotal1](https://cloud.githubusercontent.com/assets/842229/7767168/ec7f6e70-0078-11e5-9d9b-c5ab6d7cc6a4.png)
 
