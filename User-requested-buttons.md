@@ -18,3 +18,4 @@ Here's the list of all integrations requested by our users. If you feel your cod
 * Codebase (https://www.codebasehq.com/) [#740](https://github.com/toggl/toggl-button/issues/740)
 * Khan Academy (https://khanacademy.org/) [#797](https://github.com/toggl/toggl-button/issues/797)
 * Jenkins: (https://jenkins.io) [#812](https://github.com/toggl/toggl-button/issues/812)
+* Instagantt: (https://instagantt.com)
