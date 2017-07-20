@@ -13,6 +13,9 @@
 ### Bitbucket
 ![bitbucket](https://cloud.githubusercontent.com/assets/842229/7767165/ec599c36-0078-11e5-8a0c-99d73a9130b3.png)
 
+### DokuWiki
+![dokuwiki](https://user-images.githubusercontent.com/317674/28410413-4a63fd9e-6d46-11e7-8d4a-7f1d3499b303.png)
+
 ### Google Drive
 ![gdrive](https://cloud.githubusercontent.com/assets/842229/7767166/ec720424-0078-11e5-8fa3-d4c894c1d87b.png)
 
@@ -363,3 +366,6 @@ Start timer link for task and subtask(s)
 
 ### ProcessWire
 ![processwire](https://cloud.githubusercontent.com/assets/317674/24801051/4a4a2f28-1bab-11e7-88d5-663833463fdd.png)
+
+### osTicket
+![osticket](https://user-images.githubusercontent.com/317674/28410406-4652fbce-6d46-11e7-983c-dabe6542bb05.png)
