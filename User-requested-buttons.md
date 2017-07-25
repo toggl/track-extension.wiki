@@ -21,3 +21,4 @@ Here's the list of all integrations requested by our users. If you feel your cod
 * Instagantt: (https://instagantt.com)
 * Contao CMS: (https://contao.org) [#844](https://github.com/toggl/toggl-button/issues/844)
 * Service-Now: (https://service-now.com) [#855](https://github.com/toggl/toggl-button/issues/855)
+* Hangouts: (https://hangouts.google.com) [#853](https://github.com/toggl/toggl-button/issues/853)
