@@ -13,6 +13,14 @@
 ### Bitbucket
 ![bitbucket](https://cloud.githubusercontent.com/assets/842229/7767165/ec599c36-0078-11e5-8a0c-99d73a9130b3.png)
 
+### Codebase
+
+#### Ticket view
+![Codebase Ticket](https://user-images.githubusercontent.com/317674/29514977-24dbbdaa-8673-11e7-9cfd-080d42494cec.png)
+
+#### Merge Request view
+![Codebase Merge Request](https://user-images.githubusercontent.com/317674/29514979-27abbe36-8673-11e7-93e7-85d9f6df4013.png)
+
 ### DokuWiki
 ![dokuwiki](https://user-images.githubusercontent.com/317674/28410413-4a63fd9e-6d46-11e7-8d4a-7f1d3499b303.png)
 
