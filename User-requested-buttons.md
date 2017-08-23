@@ -8,6 +8,7 @@ Here's the list of all integrations requested by our users. If you feel your cod
 * ~~Freshdesk (https://www.freshdesk.com/), PR [#455](https://github.com/toggl/toggl-button/issues/455)~~
 * ~~Zube (https://zube.io/) [#409](https://github.com/toggl/toggl-button/issues/409)~~
 * ~~Basecamp 3 (https://basecamp.com/) [#383](https://github.com/toggl/toggl-button/issues/383)~~
+* ~~Codebase (https://www.codebasehq.com/) [#740](https://github.com/toggl/toggl-button/issues/740)~~
 * Microsoft Planner (https://tasks.office.com)
 * IQTELL (http://www.iqtell.com/) [#86](https://github.com/toggl/toggl-button/issues/86)
 * Uservoice (https://www.uservoice.com)
@@ -15,7 +16,6 @@ Here's the list of all integrations requested by our users. If you feel your cod
 * SpiceWorks (http://www.spiceworks.com/) [#400](https://github.com/toggl/toggl-button/issues/400)
 * TeamSupport (https://www.teamsupport.com/) [#497](https://github.com/toggl/toggl-button/issues/497)
 * ReviewBoard (https://www.reviewboard.org/) [#762](https://github.com/toggl/toggl-button/issues/762)
-* Codebase (https://www.codebasehq.com/) [#740](https://github.com/toggl/toggl-button/issues/740)
 * Khan Academy (https://khanacademy.org/) [#797](https://github.com/toggl/toggl-button/issues/797)
 * Jenkins: (https://jenkins.io) [#812](https://github.com/toggl/toggl-button/issues/812)
 * Instagantt: (https://instagantt.com)
