@@ -318,12 +318,10 @@ Start button is at the bottom right corner of the app
 ![sifterapp_detail](https://cloud.githubusercontent.com/assets/842229/14077923/c747615a-f4f9-11e5-8dec-68121b3ff80e.png)
 
 ### Zube
-#### Board view
-![zube_board_view](https://cloud.githubusercontent.com/assets/842229/14103318/3b96ea5e-f5a8-11e5-9aad-34310f8c0461.png)
 #### Modal view
-![zube_modal](https://cloud.githubusercontent.com/assets/842229/14103301/23c7153e-f5a8-11e5-8ba3-e4af6e08a39b.png)
+![zube_modal](https://user-images.githubusercontent.com/317674/30593365-f9e302ec-9d52-11e7-90c1-cd2580cf0410.png)
 #### Ticket detail view
-![zube_ticket_detail](https://cloud.githubusercontent.com/assets/842229/14103303/23c82780-f5a8-11e5-943d-5110e4c03167.png)
+![zube_ticket_detail](https://user-images.githubusercontent.com/317674/30593357-f4b187d0-9d52-11e7-85f2-5f50dd970540.png)
 
 ### AgenoCRM
 ![agenocrm](https://cloud.githubusercontent.com/assets/842229/14355010/3879bf1c-fce8-11e5-973f-9ba4eadb4e98.png)
@@ -377,3 +375,12 @@ Start timer link for task and subtask(s)
 
 ### osTicket
 ![osticket](https://user-images.githubusercontent.com/317674/28410406-4652fbce-6d46-11e7-983c-dabe6542bb05.png)
+
+### RallyDev
+![rallydev](https://user-images.githubusercontent.com/317674/30593337-dbe3d578-9d52-11e7-8286-5b3f1030cc36.png)
+
+### Spidergap
+![spidergap](https://user-images.githubusercontent.com/317674/30593356-ef577aba-9d52-11e7-8797-494a68c3878b.png)
+
+### Rollbar
+![rollbar](https://user-images.githubusercontent.com/317674/30593374-ff6e0018-9d52-11e7-81ff-8e7c61739e7f.png)
