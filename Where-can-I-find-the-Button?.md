@@ -384,3 +384,19 @@ Start timer link for task and subtask(s)
 
 ### Rollbar
 ![rollbar](https://user-images.githubusercontent.com/317674/30593374-ff6e0018-9d52-11e7-81ff-8e7c61739e7f.png)
+
+### Pagerduty
+![pagerduty](https://user-images.githubusercontent.com/317674/33993251-6c8690a6-e0de-11e7-8acf-641d620ecb2d.png)
+
+### Onshape
+![onshape](https://user-images.githubusercontent.com/317674/33993256-6fb350de-e0de-11e7-831e-44047f029543.png)
+
+### Airtable
+![airtable](https://user-images.githubusercontent.com/317674/33993257-7284b870-e0de-11e7-939d-ac5a4302c1f6.png)
+
+### Protonmail
+![protonmail](https://user-images.githubusercontent.com/317674/33993258-756692c0-e0de-11e7-82fb-e0a77fdbe829.png)
+
+### Clickup
+![clickup](https://user-images.githubusercontent.com/317674/33993260-77dd237a-e0de-11e7-8f65-fadc6e6a9ef5.png)
+
