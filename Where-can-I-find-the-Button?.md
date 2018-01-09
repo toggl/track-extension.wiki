@@ -407,3 +407,5 @@ Start timer link for task and subtask(s)
 ### Clickup
 ![clickup](https://user-images.githubusercontent.com/317674/33993260-77dd237a-e0de-11e7-8f65-fadc6e6a9ef5.png)
 
+### Sentry
+![sentry](https://user-images.githubusercontent.com/371426/34736425-02c0ae96-f55a-11e7-95c8-9f93b339824e.png)
