@@ -8,7 +8,7 @@
 ![backlog](https://cloud.githubusercontent.com/assets/317674/23460246/104e5a96-fe8d-11e6-9d87-1cb5a4df2e1e.png)
 
 ### Basecamp
-![basecamp](https://cloud.githubusercontent.com/assets/842229/7767164/ec56a21a-0078-11e5-8a2f-352f5b1f5b61.png)
+![basecamp](https://user-images.githubusercontent.com/371426/34735661-57e7531e-f557-11e7-985e-f9d9ae79b25c.png)
 
 ### Bitbucket
 ![bitbucket](https://cloud.githubusercontent.com/assets/842229/7767165/ec599c36-0078-11e5-8a0c-99d73a9130b3.png)
@@ -90,13 +90,16 @@
 
 
 ### Habitica
-![habitrpg](https://cloud.githubusercontent.com/assets/842229/6000618/92d2f1e8-aae8-11e4-865f-03d8e3ba4fc0.png)
+![habitrpg](https://user-images.githubusercontent.com/371426/34733832-e0c5571e-f550-11e7-996b-7a0ccd779038.png)
 
 ### Podio
 ![podio](https://cloud.githubusercontent.com/assets/842229/5863813/ed2a1250-a284-11e4-9046-4071299545ff.png)
 
 ### JIRA
-![jira](https://cloud.githubusercontent.com/assets/842229/6038469/f7deab3a-ac65-11e4-81dd-5bf89f792a43.png)
+**Issue view**
+![jira_issue_view](https://user-images.githubusercontent.com/371426/34734431-e637ba96-f552-11e7-87e6-abcdc7ac0e97.png)
+**Board view**
+![jira_board_view](https://user-images.githubusercontent.com/371426/34734469-02f8e8a8-f553-11e7-87dd-bebe1f76a2f5.png)
 
 ### Countersoft Gemini
 ![gemini](https://cloud.githubusercontent.com/assets/842229/6148609/b0f0b3f2-b20b-11e4-85bd-9b30cc227aa8.png)
@@ -175,7 +178,7 @@
 ![salesforce_lightning](https://cloud.githubusercontent.com/assets/842229/15008062/3296d194-11e6-11e6-8325-f7735390dfb8.png)
 
 ### GitLab
-![screen shot 2015-10-16 at 14 23 47](https://cloud.githubusercontent.com/assets/842229/10540551/aabd53d2-7411-11e5-94f9-0ed8d9c7a091.png)
+![gitlab](https://user-images.githubusercontent.com/371426/34734821-51f00ab2-f554-11e7-8337-4de0dd04b3ad.png)
 
 ### GetFlow
 ![getflow](https://cloud.githubusercontent.com/assets/842229/13951691/617e69f8-f03b-11e5-94ad-aa180ab0b092.png)
@@ -330,10 +333,8 @@ Start button is at the bottom right corner of the app
 ![minicrm](https://cloud.githubusercontent.com/assets/842229/14355009/38780a1e-fce8-11e5-9404-c9b7c39974e7.png)
 
 ### Google Calendar
-#### Detail view
-![gcalendar_detail](https://cloud.githubusercontent.com/assets/842229/14420729/50ac4b4a-ffd6-11e5-8788-cb920aefef56.png)
 #### Popup view
-![gcalendar_popup](https://cloud.githubusercontent.com/assets/842229/14420568/81e6a6a2-ffd5-11e5-9996-34369214fbb3.png)
+![gcalendar_popup](https://user-images.githubusercontent.com/371426/34735414-823853da-f556-11e7-93b5-81bb1a22bd8e.png)
 
 ### Rindle
 ![rindle](https://cloud.githubusercontent.com/assets/842229/15922962/2637e668-2e33-11e6-9c7e-d3ea97f6c7ce.png)
