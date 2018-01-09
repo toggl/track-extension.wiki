@@ -332,7 +332,13 @@ Start button is at the bottom right corner of the app
 ### MiniCRM
 ![minicrm](https://cloud.githubusercontent.com/assets/842229/14355009/38780a1e-fce8-11e5-9404-c9b7c39974e7.png)
 
-### Google Calendar
+### Google Calendar Classic
+#### Detail view		
+![gcalendar_detail](https://cloud.githubusercontent.com/assets/842229/14420729/50ac4b4a-ffd6-11e5-8788-cb920aefef56.png)		
+#### Popup view
+![gcalendar_popup](https://cloud.githubusercontent.com/assets/842229/14420568/81e6a6a2-ffd5-11e5-9996-34369214fbb3.png)
+
+### Google Calendar Modern
 #### Popup view
 ![gcalendar_popup](https://user-images.githubusercontent.com/371426/34735414-823853da-f556-11e7-93b5-81bb1a22bd8e.png)
 
