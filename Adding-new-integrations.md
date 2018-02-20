@@ -54,7 +54,7 @@ The script should look something like this:
 
 ##### Header
 
-This is needed for out javascript linting check. This can be just copied without modifications.
+This is needed for our javascript linting check. This can be just copied without modifications.
 
     /*jslint indent: 2 */
     /*global $: false, document: false, togglbutton: false*/
