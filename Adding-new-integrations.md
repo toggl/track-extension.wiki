@@ -3,7 +3,7 @@ This is a by example type of tutorial about how to add integration of a new tool
 As an example I'm going to go through the process of adding an integration named SuperCoolTool (with url https://www.supercooltool.com) to Toggl Button.
 
 
-### Clone the Toggl Button repo  
+## Clone the Toggl Button repo  
     
     git clone git@github.com:toggl/toggl-button.git
 
@@ -110,22 +110,14 @@ Just create new style rule with selector:
     }   
 and add all needed styles in it.
 
-### Update README.md with your tool information
+### Update README.md
 
-There's three places you have to add your tool here. Right at the bottom there is list of url-s.
-Add you tool url after the last tool. 
-If the last tool is:
+Add your integration to the list of [compatible services](https://github.com/toggl/toggl-button/blob/master/README.md#compatible-services).
 
-`  [83]: https://rindle.com/`
+`- [SuperCoolTool](https://www.supercooltool.com/)`
 
-add your tool to the next line
-
-`  [84]: https://www.supercooltool.com/`
-
-Now there are two more places where all the tools are listed add your tool name there like this:
-
-` - [SuperCoolTool][84]`
-
-_Please use `git squash` and merge all your commits into one commit. This keeps the git log more compact and clear._
+### Opening the pull request
 
 If you have done all that you are ready to submit a [pull request](https://github.com/toggl/toggl-button/pulls). It would be great if you would add a screenshot and description of where in the tool the toggl button link should be visible. This simplifies the checking progress for Toggl Button developers. If all is good, it will be merged shortly.
+
+_Please use `git squash` and merge all your commits into one commit. This keeps the git log more compact and clear._
