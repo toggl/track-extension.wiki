@@ -415,3 +415,6 @@ Start timer link for task and subtask(s)
 
 ### VersionOne
 ![versionone](https://user-images.githubusercontent.com/371426/38257567-d89e8560-3736-11e8-8993-a7b9926859a8.png)
+
+### Microsoft Planner
+![microsoftplanner](https://user-images.githubusercontent.com/77084/38378475-1a2f1e40-38fe-11e8-802c-ead2c0aab194.png)
