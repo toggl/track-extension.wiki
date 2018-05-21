@@ -421,3 +421,6 @@ Start timer link for task and subtask(s)
 
 ### Microsoft To-Do
 ![micosoft_to-do](https://user-images.githubusercontent.com/1716853/40291848-35d1b15c-5ce5-11e8-857f-da061b105772.png)
+
+### Heflo
+![heflo](https://user-images.githubusercontent.com/1716853/40293583-364b7dca-5cef-11e8-983b-dc2dd779a7a9.png)
