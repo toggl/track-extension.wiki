@@ -418,3 +418,6 @@ Start timer link for task and subtask(s)
 
 ### Microsoft Planner
 ![microsoftplanner](https://user-images.githubusercontent.com/77084/38378475-1a2f1e40-38fe-11e8-802c-ead2c0aab194.png)
+
+### Microsoft To-Do
+![micosoft_to-do](https://user-images.githubusercontent.com/1716853/40291848-35d1b15c-5ce5-11e8-857f-da061b105772.png)
