@@ -427,3 +427,6 @@ Start timer link for task and subtask(s)
 
 ### Teamwork Desk
 ![teamwork-desk](https://user-images.githubusercontent.com/1716853/40293824-4aaa15dc-5cf0-11e8-80cb-80f6a2fec8c9.png)
+
+### Kanboard
+![kanboard](https://user-images.githubusercontent.com/1716853/40294611-f63142c4-5cf3-11e8-8544-52ae9e2acada.png)
