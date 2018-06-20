@@ -13,6 +13,9 @@
 ### Bitbucket
 ![bitbucket](https://cloud.githubusercontent.com/assets/842229/7767165/ec599c36-0078-11e5-8a0c-99d73a9130b3.png)
 
+### Bugherd
+![bugherd](https://user-images.githubusercontent.com/360894/41660545-bb7494ce-7472-11e8-99ed-21ffa65f40f3.png)
+
 ### Codebase
 
 #### Ticket view
