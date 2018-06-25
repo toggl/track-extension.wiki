@@ -226,6 +226,12 @@ Start button is at the bottom right corner of the app
 ### Wordpress
 ![wordpress_](https://cloud.githubusercontent.com/assets/842229/13951703/61c0e292-f03b-11e5-8fb1-f84948a03b31.png)
 
+### Workast
+#### My Tasks view
+![Workast - My Tasks view](https://user-images.githubusercontent.com/360894/41849256-9e9a217e-7856-11e8-9fa4-11a5c42da259.png)
+#### Detail view
+![2018-06-25 2](https://user-images.githubusercontent.com/360894/41849274-af5437d4-7856-11e8-8658-ee081d8814db.png)
+
 ### Kanbanery
 ![kanbanery_](https://cloud.githubusercontent.com/assets/842229/13951704/61d14542-f03b-11e5-8f78-3460cb1609c7.png)
 
