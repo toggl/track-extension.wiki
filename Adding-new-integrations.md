@@ -32,8 +32,6 @@ This is the script that determines where the Toggl button is displayed on the pa
 
 The script should look something like this:
 
-    /*jslint indent: 2 */
-    /*global $: false, document: false, togglbutton: false*/
     'use strict';
 
     togglbutton.render('#task:not(.toggl)', {observe: true}, function (elem) {
@@ -54,10 +52,8 @@ The script should look something like this:
 
 ##### Header
 
-This is needed for our javascript linting check. This can be just copied without modifications.
+Make sure to add:
 
-    /*jslint indent: 2 */
-    /*global $: false, document: false, togglbutton: false*/
     'use strict';
 
 ##### Render
@@ -94,10 +90,6 @@ The `.link-list` class is a container to which we append the Toggl Button link.
    
     $('.link-list').appendChild(link);
 
-
-##### Linting the code
-
-After completing the script it is advised you run `make lint` command in the root directory of the Toggl Button project. This shows all the linting errors that appear in the script. If any errors are shown it is advised you fix them accordingly.
 
 ### Custom styles
 
