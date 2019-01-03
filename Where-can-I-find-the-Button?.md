@@ -261,7 +261,10 @@ Start button is at the bottom right corner of the app
 **Task detail**
 ![eproject_task_detail](https://cloud.githubusercontent.com/assets/842229/20058960/71c68888-a4fc-11e6-8ae2-5894d966fe72.png)
 
-### Freshdesk
+### Freshdesk Mint
+![Freshdesk Mint](https://user-images.githubusercontent.com/6432028/50640423-bc2d3d00-0f5c-11e9-8f7c-cf94c1c44a48.png)
+
+### Freshdesk (Classic)
 ![freshdesk](https://cloud.githubusercontent.com/assets/842229/13951711/61f8c842-f03b-11e5-9481-5879d34295c7.png)
 
 ### Cloudes.me
@@ -439,3 +442,7 @@ Start timer link for task and subtask(s)
 
 ### Kanboard
 ![kanboard](https://user-images.githubusercontent.com/1716853/40294611-f63142c4-5cf3-11e8-8544-52ae9e2acada.png)
+
+### Produck
+
+![Produck](https://user-images.githubusercontent.com/29934350/50020149-d73b0b80-ffb3-11e8-8692-2dc564d9520c.png)
