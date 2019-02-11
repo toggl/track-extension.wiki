@@ -170,15 +170,36 @@
 ### Waffle.io
 <img width="1369" alt="waffle io" src="https://cloud.githubusercontent.com/assets/842229/9305549/eab2ef06-44fa-11e5-84a8-47e7d5ca6b3d.png">
 
-### Salesforce
-#### Salesforce Task List view
-![screen shot 2016-10-26 at 13 55 52](https://cloud.githubusercontent.com/assets/842229/19723586/929c1158-9b84-11e6-993d-d296a3b53e6a.png)
-
-#### Salesforce Task detail view
-![salesforce_detail](https://cloud.githubusercontent.com/assets/842229/10479068/6683406c-726a-11e5-8b18-51f2420a98ec.png)
-
 ### Salesforce Lightning
-![salesforce_lightning](https://cloud.githubusercontent.com/assets/842229/15008062/3296d194-11e6-11e6-8325-f7735390dfb8.png)
+
+## Sales
+
+#### Task
+
+![image](https://user-images.githubusercontent.com/1716853/52361302-eeeab980-2a63-11e9-95c5-879e1e658864.png)
+
+#### Contact
+
+![image](https://user-images.githubusercontent.com/1716853/52361349-0f1a7880-2a64-11e9-91b0-8b591216669a.png)
+
+#### Account
+
+![image](https://user-images.githubusercontent.com/1716853/52361396-26f1fc80-2a64-11e9-9acb-3af91cc5c8d7.png)
+
+
+### Sales Console
+
+#### Task
+
+![image](https://user-images.githubusercontent.com/1716853/52361648-b3042400-2a64-11e9-8da6-ac1577610e41.png)
+
+#### Contact
+
+![image](https://user-images.githubusercontent.com/1716853/52361686-cdd69880-2a64-11e9-9c8a-7b584dde59d6.png)
+
+#### Account
+
+![image](https://user-images.githubusercontent.com/1716853/52361761-fe1e3700-2a64-11e9-9d71-617addd46d2d.png)
 
 ### GitLab
 ![gitlab](https://user-images.githubusercontent.com/371426/34734821-51f00ab2-f554-11e7-8337-4de0dd04b3ad.png)
