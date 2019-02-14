@@ -170,6 +170,14 @@
 ### Waffle.io
 <img width="1369" alt="waffle io" src="https://cloud.githubusercontent.com/assets/842229/9305549/eab2ef06-44fa-11e5-84a8-47e7d5ca6b3d.png">
 
+### Salesforce (Legacy)
+
+#### Salesforce Task List view	
+![screen shot 2016-10-26 at 13 55 52](https://cloud.githubusercontent.com/assets/842229/19723586/929c1158-9b84-11e6-993d-d296a3b53e6a.png)
+
+#### Salesforce Task detail view
+![salesforce_detail](https://cloud.githubusercontent.com/assets/842229/10479068/6683406c-726a-11e5-8b18-51f2420a98ec.png)
+
 ### Salesforce Lightning
 
 ## Sales
