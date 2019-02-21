@@ -114,7 +114,7 @@ const link = togglbutton.createTimerLink({
 });
 ```
 
-There is a `buttonStyle` option you can use. If you pass `'minimal'` to this option, only the button icon will be displayed, the text 'Start Timer' will not be included.
+There is a `buttonType` option you can use. If you pass `'minimal'` to this option, only the button icon will be displayed, the text 'Start Timer' will not be included.
 
 ##### Toggl button location
 
