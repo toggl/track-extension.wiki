@@ -475,3 +475,14 @@ Start timer link for task and subtask(s)
 ### Produck
 
 ![Produck](https://user-images.githubusercontent.com/29934350/50020149-d73b0b80-ffb3-11e8-8692-2dc564d9520c.png)
+
+### Fibery.io
+
+#### Task
+![Fibery.io-task](https://user-images.githubusercontent.com/2513341/58317908-9683d000-7e38-11e9-8d9c-231e7ea09f04.png)
+
+#### Document
+![Fibery.io-document](https://user-images.githubusercontent.com/2513341/58317910-9683d000-7e38-11e9-951e-6b832a5f1531.png)
+
+#### Work item
+![Fibery.io-work-item](https://user-images.githubusercontent.com/2513341/58317912-971c6680-7e38-11e9-8fab-9472d36cf7ac.png)
