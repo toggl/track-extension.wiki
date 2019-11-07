@@ -1,5 +1,5 @@
 ### Any.Do
-![anydo](https://cloud.githubusercontent.com/assets/842229/7767148/db34595a-0078-11e5-9e67-74c16ce8704b.png)
+![anydo](https://user-images.githubusercontent.com/50156618/68355211-b0a13880-0162-11ea-93de-38b58c1a321b.png)
 
 ### Asana
 <img width="1468" alt="new-asana" src="https://cloud.githubusercontent.com/assets/842229/10393695/c6c8df46-6e9a-11e5-9b14-9b1a2ac90ff6.png">
@@ -58,7 +58,7 @@
 ![teamweek](https://cloud.githubusercontent.com/assets/842229/7767171/ec86008c-0078-11e5-9d1d-9b484d39ad74.png)
 
 ### Todoist
-![todoist](https://cloud.githubusercontent.com/assets/842229/7767173/ec8b1be4-0078-11e5-93ad-3b4977513b79.png)
+![todoist](https://user-images.githubusercontent.com/50156618/68355229-c31b7200-0162-11ea-9004-b0b5b5d0d82c.png)
 
 ### Trac
 ![trac](https://cloud.githubusercontent.com/assets/842229/7767174/ec8ce4ec-0078-11e5-92ea-7eafee823c95.png)
