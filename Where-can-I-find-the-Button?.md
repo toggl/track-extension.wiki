@@ -2,7 +2,7 @@
 ![anydo](https://user-images.githubusercontent.com/50156618/68355211-b0a13880-0162-11ea-93de-38b58c1a321b.png)
 
 ### Asana
-<img width="1468" alt="new-asana" src="https://cloud.githubusercontent.com/assets/842229/10393695/c6c8df46-6e9a-11e5-9b14-9b1a2ac90ff6.png">
+![asana](https://user-images.githubusercontent.com/50156618/68355621-ec88cd80-0163-11ea-9805-796cb250454d.png)
 
 ### Backlog
 ![backlog](https://cloud.githubusercontent.com/assets/317674/23460246/104e5a96-fe8d-11e6-9d87-1cb5a4df2e1e.png)
