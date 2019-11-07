@@ -114,7 +114,7 @@
 ![esa](https://cloud.githubusercontent.com/assets/842229/6148611/b11fdde4-b20b-11e4-81d4-8510f5abe222.png)
 
 ### Google mail
-![gmail](https://user-images.githubusercontent.com/50156618/68354593-f52bd480-0160-11ea-80dd-496a8e9682cf.png)
+![gmail](https://user-images.githubusercontent.com/50156618/68354885-be09f300-0161-11ea-9ff4-ede044cd95d3.png)
 
 ### Redmine
 ![redmine](https://cloud.githubusercontent.com/assets/842229/6245396/0015ffc2-b767-11e4-8f81-1bfe0f340876.png)
