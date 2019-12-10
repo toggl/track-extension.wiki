@@ -33,6 +33,10 @@
 ### Github
 ![github](https://cloud.githubusercontent.com/assets/1412705/23610762/1e0352a0-0274-11e7-9268-a3983f36cf72.png)
 
+#### Notion
+
+![Notion popup view](https://user-images.githubusercontent.com/6432028/70523649-6af9d600-1b3b-11ea-8cb2-5689bb0cf689.png)
+
 ### Husky Marketing Planner
 ![Husky Marketing Planner](https://user-images.githubusercontent.com/317674/26926039-9f237962-4c54-11e7-97e1-7eb164caf2c6.png)
 
