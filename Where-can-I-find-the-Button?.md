@@ -184,34 +184,9 @@
 
 ### Salesforce Lightning
 
-## Sales
+The button will appear in the Utility Bar across all of Salesforce Lightning.
 
-#### Task
-
-![image](https://user-images.githubusercontent.com/1716853/52361302-eeeab980-2a63-11e9-95c5-879e1e658864.png)
-
-#### Contact
-
-![image](https://user-images.githubusercontent.com/1716853/52361349-0f1a7880-2a64-11e9-91b0-8b591216669a.png)
-
-#### Account
-
-![image](https://user-images.githubusercontent.com/1716853/52361396-26f1fc80-2a64-11e9-9acb-3af91cc5c8d7.png)
-
-
-### Sales Console
-
-#### Task
-
-![image](https://user-images.githubusercontent.com/1716853/52361648-b3042400-2a64-11e9-8da6-ac1577610e41.png)
-
-#### Contact
-
-![image](https://user-images.githubusercontent.com/1716853/52361686-cdd69880-2a64-11e9-9c8a-7b584dde59d6.png)
-
-#### Account
-
-![image](https://user-images.githubusercontent.com/1716853/52361761-fe1e3700-2a64-11e9-9d71-617addd46d2d.png)
+![Salesforce Lightning](https://user-images.githubusercontent.com/6432028/83395210-cc677700-a3f1-11ea-9a07-f410df578cff.png)
 
 ### GitLab
 ![gitlab](https://user-images.githubusercontent.com/371426/34734821-51f00ab2-f554-11e7-8337-4de0dd04b3ad.png)
