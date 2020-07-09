@@ -37,6 +37,8 @@
 
 ![Notion popup view](https://user-images.githubusercontent.com/6432028/70523649-6af9d600-1b3b-11ea-8cb2-5689bb0cf689.png)
 
+![Notion single-page view](https://user-images.githubusercontent.com/7033216/87032590-258eab80-c1e5-11ea-858c-4b169ff83507.png)
+
 ### Husky Marketing Planner
 ![Husky Marketing Planner](https://user-images.githubusercontent.com/317674/26926039-9f237962-4c54-11e7-97e1-7eb164caf2c6.png)
 
