@@ -426,8 +426,12 @@ Start timer link for task and subtask(s)
 ### Protonmail
 ![protonmail](https://user-images.githubusercontent.com/317674/33993258-756692c0-e0de-11e7-82fb-e0a77fdbe829.png)
 
-### Clickup
-![clickup](https://user-images.githubusercontent.com/317674/33993260-77dd237a-e0de-11e7-8f65-fadc6e6a9ef5.png)
+### ClickUp
+![clickup](https://user-images.githubusercontent.com/7033216/94787805-14fc6480-03d3-11eb-935c-b84a32487daa.png)
+
+In order to see the Toggl Track Browser extension button, user also needs to enable the `Time Tracking` ClickApp in the settings:
+
+![clickup](https://user-images.githubusercontent.com/7033216/94685316-8b448c80-0329-11eb-83f3-276266f740b3.png)
 
 ### Sentry
 ![sentry](https://user-images.githubusercontent.com/371426/34736425-02c0ae96-f55a-11e7-95c8-9f93b339824e.png)
