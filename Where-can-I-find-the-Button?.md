@@ -16,6 +16,9 @@
 ### Bugherd
 ![bugherd](https://user-images.githubusercontent.com/360894/41660545-bb7494ce-7472-11e8-99ed-21ffa65f40f3.png)
 
+### Bugsnag
+![image](https://user-images.githubusercontent.com/360894/140091543-a0230a99-0e1a-401f-bd17-68ec2d153abc.png)
+
 ### Codebase
 
 #### Ticket view
